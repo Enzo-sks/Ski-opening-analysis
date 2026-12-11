@@ -361,8 +361,17 @@ class ClientPoli:
         return r, finale, MAX_ESSAIS
 
 
+ATTENTES_RESEAU_S = (30, 60, 120, 180)  # au réveil d'une veille, le Wi-Fi peut mettre du temps à revenir
+
+
 def charger_robots(client):
     r, _ = client.get(BASE_URL + "/robots.txt", detecter=False)
+    for attente in ATTENTES_RESEAU_S:
+        if r is not None:
+            break
+        client.log.warning(f"Réseau indisponible (réveil de veille ?) : nouvel essai de robots.txt dans {attente} s")
+        time.sleep(attente)
+        r, _ = client.get(BASE_URL + "/robots.txt", detecter=False)
     if r is None or r.status_code != 200:
         raise RuntimeError(f"robots.txt illisible ({getattr(r, 'status_code', 'réseau')}) : arrêt par prudence")
     pol = PolitiqueRobots(r.content.decode("utf-8", errors="replace"), client.ua)
