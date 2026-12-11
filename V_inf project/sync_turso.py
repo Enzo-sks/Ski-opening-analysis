@@ -34,7 +34,9 @@ import requests
 
 import skiinfo_common as C
 
-ENV_FILE = C.BASE_DIR / ".env"
+# .env : d'abord à côté des scripts, sinon à la racine du dépôt (dossier parent)
+ENV_FILE = next((d / ".env" for d in (C.BASE_DIR, C.BASE_DIR.parent) if (d / ".env").exists()),
+                C.BASE_DIR / ".env")
 TIMEOUT = 120
 # Tables envoyées et leur clé primaire (doit exister sur Turso pour ON CONFLICT)
 TABLES = {
