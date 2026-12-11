@@ -284,4 +284,13 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    code = main()
+    # Envoi vers Turso APRÈS la mise à jour locale (déjà enregistrée quoi qu'il arrive).
+    # Pas d'envoi si le disjoncteur est actif (4) ou si un autre passage tourne (5).
+    if code not in (4, 5):
+        try:
+            import sync_turso
+            sync_turso.synchroniser(C.configurer_logs("collect"))
+        except Exception as e:  # un problème Turso ne doit jamais faire échouer la collecte
+            C.configurer_logs("collect").error(f"Turso : erreur inattendue ({type(e).__name__})")
+    sys.exit(code)

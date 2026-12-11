@@ -54,7 +54,9 @@ COHORT_CSV = BASE_DIR / "cohort_frozen.csv"
 SITEMAP_LOCAL = BASE_DIR / "raw_test" / "sitemap__sitemap_website__xml.xml"
 
 # Si un groupe d'une page est tronqué (> 100 stations), on lit aussi ces sous-régions.
-FALLBACK_SOUS_REGIONS = {"alpes-du-nord": ["savoie", "hautes-savoie", "isere"]}
+# Couverture vérifiée le 11/12/2026 : savoie + hautes-savoie + isere = 107/112 stations ;
+# les 5 restantes sont probablement drômoises (Font d'Urle, Col de Rousset, Lus la Jarjatte...).
+FALLBACK_SOUS_REGIONS = {"alpes-du-nord": ["savoie", "hautes-savoie", "isere", "drome"]}
 
 # Groupes d'état du JSON (vérifiés le 11/12/2026 en croisant avec les titres des tableaux)
 GROUPES = {
@@ -597,6 +599,53 @@ CREATE TABLE IF NOT EXISTS snapshots (
 );
 CREATE INDEX IF NOT EXISTS idx_snap_run ON snapshots(run_id);
 CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT);
+
+-- ===== VUES D'HISTORIQUE (calculées à la volée, rien n'est dupliqué) =====
+-- Historique lisible : une ligne par station et par passage réussi
+CREATE VIEW IF NOT EXISTS v_historique AS
+SELECT s.run_id, s.scrape_date, s.scrape_time_local, st.pays, st.zone, st.nom, s.station_id,
+       s.etat_norm, s.runs_open, s.runs_total, s.lifts_open, s.lifts_total,
+       s.snow_base_cm, s.snow_summit_cm, s.snow_72h_cm, s.forecast_snow_3d_cm,
+       s.opening_date, s.closing_date, s.report_age_days, s.temp_base_max, s.temp_summit_max
+FROM snapshots s JOIN stations st USING (station_id)
+WHERE s.fetch_status = 'OK';
+
+-- Changements entre deux observations réussies consécutives d'une même station
+CREATE VIEW IF NOT EXISTS v_changements AS
+WITH o AS (
+  SELECT s.station_id, s.run_id, s.scrape_time_local, s.etat_norm, s.opening_date, s.runs_open,
+         LAG(s.run_id)       OVER w AS run_id_avant,
+         LAG(s.etat_norm)    OVER w AS etat_avant,
+         LAG(s.opening_date) OVER w AS opening_date_avant,
+         LAG(s.runs_open)    OVER w AS runs_open_avant
+  FROM snapshots s WHERE s.fetch_status = 'OK'
+  WINDOW w AS (PARTITION BY s.station_id ORDER BY s.scraped_at_utc)
+)
+SELECT o.scrape_time_local, o.run_id_avant, o.run_id, st.pays, st.nom, o.station_id,
+       CASE WHEN o.etat_avant IS NOT o.etat_norm THEN 'ETAT'
+            WHEN o.opening_date_avant IS NOT o.opening_date THEN 'DATE_PREVUE'
+            ELSE 'PISTES' END AS type_changement,
+       o.etat_avant, o.etat_norm AS etat_apres,
+       o.opening_date_avant, o.opening_date AS opening_date_apres,
+       o.runs_open_avant, o.runs_open AS runs_open_apres
+FROM o JOIN stations st USING (station_id)
+WHERE o.run_id_avant IS NOT NULL
+  AND (o.etat_avant IS NOT o.etat_norm
+       OR o.opening_date_avant IS NOT o.opening_date
+       OR o.runs_open_avant IS NOT o.runs_open);
+
+-- Résumé par passage et par pays
+CREATE VIEW IF NOT EXISTS v_resume_passages AS
+SELECT s.run_id, MIN(s.scrape_time_local) AS heure, st.pays,
+       COUNT(*) AS n_stations,
+       SUM(s.fetch_status = 'OK') AS n_ok,
+       SUM(s.etat_norm IN ('OPEN','OPEN_WEEKEND')) AS ouvertes,
+       SUM(s.etat_norm IN ('CLOSED','CLOSED_TEMP')) AS fermees,
+       SUM(s.etat_norm = 'NOT_REPORTED') AS non_communique,
+       ROUND(100.0 * SUM(s.etat_norm IN ('OPEN','OPEN_WEEKEND')) / NULLIF(SUM(s.fetch_status = 'OK'), 0), 1) AS pct_ouvertes,
+       ROUND(AVG(s.snow_summit_cm), 1) AS neige_sommet_moy_cm
+FROM snapshots s JOIN stations st USING (station_id)
+GROUP BY s.run_id, st.pays;
 """
 
 

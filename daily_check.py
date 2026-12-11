@@ -82,8 +82,31 @@ def main():
         alertes.append(f"{n_tronq} page(s) tronquée(s) : vérifier que les sous-régions de secours couvrent tout")
     if n_incoh:
         alertes.append(f"{n_incoh} lignes où openFlag ne correspond pas au groupe : définition modifiée ?")
+    # --- Changements des dernières 24 h (vue v_changements) ---
+    hier = C.iso(loc - timedelta(days=1))
+    chg = con.execute("SELECT type_changement, COUNT(*) FROM v_changements WHERE scrape_time_local >= ? GROUP BY 1",
+                      (hier,)).fetchall()
+    log.info("Changements des dernières 24 h : " + (", ".join(f"{t} {n}" for t, n in chg) or "aucun"))
+    for r in con.execute("SELECT pays, nom, etat_avant, etat_apres, opening_date_avant, opening_date_apres "
+                         "FROM v_changements WHERE scrape_time_local >= ? AND type_changement != 'PISTES' "
+                         "ORDER BY pays, nom LIMIT 40", (hier,)):
+        if r[2] != r[3]:
+            log.info(f"   {r[0]:<13} {r[1]:<35} {r[2]} -> {r[3]}")
+        else:
+            log.info(f"   {r[0]:<13} {r[1]:<35} date prévue {r[4]} -> {r[5]}")
+
     tot = con.execute("SELECT COUNT(*), SUM(fetch_status='OK') FROM snapshots").fetchone()
     log.info(f"Total panel : {tot[0]} lignes, dont {tot[1] or 0} mesures OK")
+
+    # --- Envoi vers Turso ---
+    try:
+        import sync_turso
+        n_attente, err, dernier_ok = sync_turso.etat_local()
+        log.info(f"Turso : dernier envoi réussi {dernier_ok or 'jamais'} ; passages en attente : {n_attente}")
+        if n_attente or err:
+            alertes.append(f"Turso : {n_attente} passage(s) non envoyé(s). Dernière erreur : {err or '-'}")
+    except Exception as e:
+        alertes.append(f"Turso : état illisible ({type(e).__name__})")
 
     # --- Disque ---
     libre = shutil.disk_usage(C.BASE_DIR).free / 1e9
