@@ -1,0 +1,33 @@
+# --- Données collectées et fichiers produits (redistribution soumise aux CGU de skiinfo.fr) ---
+data/
+raw/
+raw_test/
+backups/
+logs/
+exports/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.parquet
+*.html.gz
+collect.lock
+STOP_DISJONCTEUR.txt
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- Secrets éventuels (si l'email de contact est sorti du code) ---
+.env
+config_local.py
+
+# --- Éditeurs / système ---
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

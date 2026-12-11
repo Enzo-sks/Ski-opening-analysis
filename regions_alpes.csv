@@ -1,0 +1,33 @@
+region_slug,pays,zone,nb_stations_sitemap,url,remarque
+alpes-du-nord,France,alpin,112,https://www.skiinfo.fr/alpes-du-nord/bulletin-neige,
+alpes-du-sud,France,alpin,44,https://www.skiinfo.fr/alpes-du-sud/bulletin-neige,
+savoie,France,alpin,1,https://www.skiinfo.fr/savoie/bulletin-neige,1 seule station rattachée ici
+valais,Suisse,alpin,39,https://www.skiinfo.fr/valais/bulletin-neige,
+les-grisons,Suisse,alpin,31,https://www.skiinfo.fr/les-grisons/bulletin-neige,
+oberland-bernois,Suisse,alpin,25,https://www.skiinfo.fr/oberland-bernois/bulletin-neige,
+suisse-centrale,Suisse,alpin,15,https://www.skiinfo.fr/suisse-centrale/bulletin-neige,
+suisse-orientale,Suisse,alpin,18,https://www.skiinfo.fr/suisse-orientale/bulletin-neige,
+tessin,Suisse,alpin,4,https://www.skiinfo.fr/tessin/bulletin-neige,
+fribourg,Suisse,bordure,8,https://www.skiinfo.fr/fribourg/bulletin-neige,Préalpes
+canton-de-vaud,Suisse,bordure,1,https://www.skiinfo.fr/canton-de-vaud/bulletin-neige,Préalpes
+lac-leman,Suisse,bordure,5,https://www.skiinfo.fr/lac-leman/bulletin-neige,Préalpes vaudoises (à vérifier)
+region-de-bern,Suisse,bordure,5,https://www.skiinfo.fr/region-de-bern/bulletin-neige,Préalpes (à vérifier)
+tyrol,Autriche,alpin,91,https://www.skiinfo.fr/tyrol/bulletin-neige,
+salzbourg,Autriche,alpin,31,https://www.skiinfo.fr/salzbourg/bulletin-neige,
+vorarlberg,Autriche,alpin,22,https://www.skiinfo.fr/vorarlberg/bulletin-neige,
+carinthie,Autriche,alpin,20,https://www.skiinfo.fr/carinthie/bulletin-neige,
+styrie,Autriche,alpin,35,https://www.skiinfo.fr/styrie/bulletin-neige,
+haute-autriche,Autriche,bordure,12,https://www.skiinfo.fr/haute-autriche/bulletin-neige,Alpes du Nord calcaires + collines (à vérifier)
+basse-autriche,Autriche,bordure,13,https://www.skiinfo.fr/basse-autriche/bulletin-neige,Préalpes orientales (à vérifier)
+vallee-daoste,Italie,alpin,20,https://www.skiinfo.fr/vallee-daoste/bulletin-neige,
+piemont,Italie,alpin,38,https://www.skiinfo.fr/piemont/bulletin-neige,
+lombardie,Italie,alpin,25,https://www.skiinfo.fr/lombardie/bulletin-neige,
+trentin,Italie,alpin,30,https://www.skiinfo.fr/trentin/bulletin-neige,
+haut-adige,Italie,alpin,28,https://www.skiinfo.fr/haut-adige/bulletin-neige,
+venetie,Italie,alpin,15,https://www.skiinfo.fr/venetie/bulletin-neige,Dolomites
+frioul,Italie,alpin,7,https://www.skiinfo.fr/frioul/bulletin-neige,
+ligurie,Italie,bordure,1,https://www.skiinfo.fr/ligurie/bulletin-neige,Alpes ligures
+oberbayern,Allemagne,alpin,27,https://www.skiinfo.fr/oberbayern/bulletin-neige,
+allgau,Allemagne,alpin,30,https://www.skiinfo.fr/allgau/bulletin-neige,
+slovenie,Slovénie,alpin,11,https://www.skiinfo.fr/slovenie/bulletin-neige,
+liechtenstein,Liechtenstein,alpin,1,https://www.skiinfo.fr/liechtenstein/bulletin-neige,

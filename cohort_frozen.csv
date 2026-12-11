@@ -1,0 +1,766 @@
+﻿station_id,uuid,nom,pays,pays_code,region_slug,region_page,zone,url,cohort,date_inclusion,etat_inclusion
+allgau/adelharzlifte,2130,Adelharz - Breitenstein Lifte,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/adelharzlifte/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/alpsee-bergwelt,2983,Alpsee Bergwelt,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/alpsee-bergwelt/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/alpspitz-nesselwang,2686,Alpspitz Nesselwang,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/alpspitz-nesselwang/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/balderschwang,2289,Balderschwang,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/balderschwang/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/bolsterlang,1971,Hörnerbahn Bolsterlang,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/bolsterlang/bulletin-neige,BASE,2026-12-11,OPEN
+allgau/breitenberg-pfronten,2110,Breitenberg,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/breitenberg-pfronten/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/buchenberg-buching,2613,Buchenberg Buching,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/buchenberg-buching/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/buron-wertach,2637,Buron - Wertach,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/buron-wertach/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/fellhorn-kanzelwand,2602,Fellhorn - Kanzelwand,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/fellhorn-kanzelwand/bulletin-neige,BASE,2026-12-11,OPEN
+allgau/fischen-im-allgau,2061,Fischen im Allgäu,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/fischen-im-allgau/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/grasgehren,2296,Grasgehren,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/grasgehren/bulletin-neige,BASE,2026-12-11,OPEN
+allgau/gruentenlifte,2997,Grüntenlifte,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/gruentenlifte/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+allgau/huendle-erlebnisbahn-oberstaufen,2991,Hündle Oberstaufen,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/huendle-erlebnisbahn-oberstaufen/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/immenstadt-mittagbahn,1979,Immenstadt - Mittagbahn,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/immenstadt-mittagbahn/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/maierhofen,2147,Maierhöfen Flucken,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/maierhofen/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+allgau/oberjoch,2285,Oberjoch,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/oberjoch/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/oberstaufen-hochgrat,2981,Oberstaufen - Hochgrat,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/oberstaufen-hochgrat/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/oberstaufen-skiarena-steibis,2400,Oberstaufen - Skiarena Steibis,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/oberstaufen-skiarena-steibis/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/oberstdorf-nebelhorn,2622,Oberstdorf - Nebelhorn,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/oberstdorf-nebelhorn/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/oberstdorf-soellereck-hoellwies,2993,Oberstdorf - Söllereck/Höllwies,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/oberstdorf-soellereck-hoellwies/bulletin-neige,BASE,2026-12-11,OPEN
+allgau/ofterschwang-gunzesried,1697,Ofterschwang - Gunzesried,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/ofterschwang-gunzesried/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/oy-mittelberg,2994,Oy-Mittelberg,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/oy-mittelberg/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/scheidegg-moeggers,2144,Scheidegg - Möggers,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/scheidegg-moeggers/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/schwangau-tegelberg,1704,Schwangau - Tegelberg,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/schwangau-tegelberg/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/schwarzenlifte-eschach,3720,Schwärzenlifte Eschach,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/schwarzenlifte-eschach/bulletin-neige,BASE,2026-12-11,OPEN
+allgau/skizentrum-pfronten-steinach,1848,Skizentrum Pfronten - Steinach,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/skizentrum-pfronten-steinach/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/sonthofen,1824,Sonthofen,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/sonthofen/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+allgau/thalerhoehe,2789,Thalerhöhe,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/thalerhoehe/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/unterjoch,2980,Unterjoch,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/unterjoch/bulletin-neige,BASE,2026-12-11,CLOSED
+allgau/weiler-simmerberg,2680,Weiler - Simmerberg,Allemagne,DE,allgau,allgau,alpin,https://www.skiinfo.fr/allgau/weiler-simmerberg/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/abondance,2916,Abondance,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/abondance/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/albiez-montrond,3017,Albiez Montrond,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/albiez-montrond/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+alpes-du-nord/alpe-dhuez,592,Alpe d'Huez,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/alpe-dhuez/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/alpe-du-grand-serre,2652,Alpe du Grand Serre,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/alpe-du-grand-serre/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/areches-beaufort,2658,Areches Beaufort,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/areches-beaufort/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/auris-en-oisans,1837,Auris en oisans,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/auris-en-oisans/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/aussois,1766,Aussois,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/aussois/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/autrans,2350,Autrans Méaudre,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/autrans/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/avoriaz,587,Avoriaz,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/avoriaz/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/bellevaux-hirmentaz,2207,Bellevaux - Hirmentaz,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/bellevaux-hirmentaz/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/bernex,2609,Bernex,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/bernex/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/bessans,2601,Bessans,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/bessans/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/bonneval-sur-arc,2415,Bonneval sur Arc,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/bonneval-sur-arc/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/bramans,2542,Bramans,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/bramans/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/brides-les-bains,3021,Brides les Bains,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/brides-les-bains/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/chamonix,106,Chamonix,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/chamonix/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/champagny-en-vanoise,1773,Champagny en Vanoise,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/champagny-en-vanoise/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/chamrousse,2390,Chamrousse,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/chamrousse/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/chatel,585,Chatel,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/chatel/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/col-de-marcieu,3027,Col de Marcieu,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/col-de-marcieu/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/col-de-porte,2145,Col de Porte,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/col-de-porte/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/col-de-rousset,2327,Col de Rousset,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/col-de-rousset/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/col-dornon,2787,Col d'Ornon,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/col-dornon/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/combloux,2307,Combloux,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/combloux/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/cordon,1695,Cordon,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/cordon/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/correncon-en-vercors,3029,Corrençon en Vercors,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/correncon-en-vercors/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/courchevel,117,Courchevel,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/courchevel/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/crest-voland-cohennoz,3030,Crest Voland Cohennoz,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/crest-voland-cohennoz/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/doucy,1693,Doucy,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/doucy/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/flaine,1310,Flaine,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/flaine/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/flumet-st-nicolas-la-chapelle,3033,Flumet - St Nicolas la Chapelle,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/flumet-st-nicolas-la-chapelle/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/font-durle,2780,Font d'Urle,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/font-durle/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/gresse-en-vercors,2096,Gresse en Vercors,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/gresse-en-vercors/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/la-chapelle-dabondance,2051,La Chapelle d'Abondance,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/la-chapelle-dabondance/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/la-clusaz,2440,La Clusaz,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/la-clusaz/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/la-giettaz,3036,La Giettaz,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/la-giettaz/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/la-norma,2549,La Norma,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/la-norma/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/la-plagne,206,La Plagne,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/la-plagne/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/la-rosiere-1850,2212,La Rosière 1850,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/la-rosiere-1850/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/la-sambuy,3051,La Sambuy,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/la-sambuy/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+alpes-du-nord/la-tania,1812,La Tania,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/la-tania/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/la-toussuire,3056,La Toussuire,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/la-toussuire/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/lans-en-vercors,2441,Lans en Vercors,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/lans-en-vercors/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+alpes-du-nord/le-collet-dallevard,2568,Le Collet d'Allevard,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/le-collet-dallevard/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+alpes-du-nord/le-corbier,2062,Le Corbier,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/le-corbier/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/le-desert-dentremonts,1895,Le Désert d'Entremont,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/le-desert-dentremonts/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/le-grand-bornand,1791,Le Grand Bornand,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/le-grand-bornand/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/le-granier-vallee-des-entremonts,1774,Le Granier,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/le-granier-vallee-des-entremonts/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/le-reposoir,2466,Le Reposoir,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/le-reposoir/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/le-sappey-en-chartreuse,3361,Le Sappey en Chartreuse,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/le-sappey-en-chartreuse/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/le-semnoz,3050,Le Semnoz,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/le-semnoz/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-2-alpes,593,Les 2 Alpes,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-2-alpes/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+alpes-du-nord/les-7-laux,2335,Les 7 Laux,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-7-laux/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-aillons-margeriaz,1954,Aillons Margeriaz,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-aillons-margeriaz/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-arcs-bourg-st-maurice,1305,Les Arcs,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-arcs-bourg-st-maurice/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-bottieres,3565,Les Bottières,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-bottieres/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-brasses,2394,Les Brasses,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-brasses/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-carroz,1885,Les Carroz,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-carroz/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-contamines-montjoie,2800,Les Contamines Montjoie,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-contamines-montjoie/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-coulmes,2762,Les Coulmes,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-coulmes/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-egaux,3550,Les Egaux,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-egaux/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-gets,1563,Les Gets,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-gets/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-haberes,1956,Les Habères,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-haberes/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-houches,2456,Les Houches,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-houches/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-karellis,1822,Les Karellis,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-karellis/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/les-menuires,1564,Les Menuires,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-menuires/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/les-saisies,1708,Les Saisies,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/les-saisies/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/lus-la-jarjatte,1873,Lus la Jarjatte,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/lus-la-jarjatte/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/manigod,2076,Manigod,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/manigod/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/megeve,1085,Megève,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/megeve/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/meribel,598,Méribel,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/meribel/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/mont-saxonnex,2573,Mont Saxonnex,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/mont-saxonnex/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/montchavin-les-coches,2228,Montchavin - La Plagne,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/montchavin-les-coches/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/montmin-col-de-la-forclaz,3034,Montmin - Col de la Forclaz,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/montmin-col-de-la-forclaz/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/montriond,3043,Montriond,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/montriond/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/morillon,2641,Morillon,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/morillon/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/morzine,590,Morzine,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/morzine/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/notre-dame-de-bellecombe,2054,Notre Dame de Bellecombe,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/notre-dame-de-bellecombe/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/orelle,3046,Orelle,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/orelle/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/oz-en-oisans,2349,OZ 3300,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/oz-en-oisans/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/passy,2380,Passy Plaine Joux,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/passy/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/peisey-vallandry,599,Peisey-Vallandry,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/peisey-vallandry/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/pralognan-la-vanoise,2067,Pralognan la Vanoise,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/pralognan-la-vanoise/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/praz-de-lys-sommand,2739,Praz de Lys Sommand,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/praz-de-lys-sommand/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/praz-sur-arly,1700,Praz sur Arly,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/praz-sur-arly/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/romme,1914,Romme,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/romme/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/saint-colomban-villards,3053,Saint Colomban des Villards,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/saint-colomban-villards/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/saint-francois-longchamp,1845,Saint François Longchamp,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/saint-francois-longchamp/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/saint-gervais-mont-blanc,595,Saint Gervais Mont-Blanc,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/saint-gervais-mont-blanc/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/saint-hilaire-du-touvet,2365,Saint Hilaire du Touvet,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/saint-hilaire-du-touvet/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/saint-jean-daulps,2511,Roc d'Enfer - St Jean d'Aulps,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/saint-jean-daulps/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/saint-jean-de-sixt,1754,Saint Jean de Sixt,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/saint-jean-de-sixt/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+alpes-du-nord/saint-martin-de-belleville,2422,Saint Martin de Belleville,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/saint-martin-de-belleville/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/saint-pierre-de-chartreuse,594,Saint Pierre de Chartreuse / Le Planolet,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/saint-pierre-de-chartreuse/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/saint-sorlin-darves,2467,Saint Sorlin d'Arves,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/saint-sorlin-darves/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/sainte-foy-tarentaise,2623,Sainte Foy Tarentaise,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/sainte-foy-tarentaise/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/samoens,1735,Samoëns,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/samoens/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/savoie-grand-revard,2533,Savoie Grand Revard,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/savoie-grand-revard/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/sixt-fer-a-cheval,3052,Sixt Fer à Cheval,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/sixt-fer-a-cheval/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/st-jean-darves,2098,Saint Jean d'Arves,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/st-jean-darves/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/thollon-les-memises,2471,Thollon les Memises,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/thollon-les-memises/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/tignes,600,Tignes,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/tignes/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/val-cenis,2784,Val Cenis,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/val-cenis/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/val-disere,483,Val d'Isère,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/val-disere/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/val-thorens,602,Val Thorens,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/val-thorens/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/valfrejus,1934,Valfréjus,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/valfrejus/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/valloire,2084,Valloire,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/valloire/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/valmeinier,2093,Valmeinier,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/valmeinier/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/valmorel,2760,Valmorel,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/valmorel/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/vaujany,1827,Vaujany,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/vaujany/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-nord/villard-de-lans,2311,Villard de Lans,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/villard-de-lans/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-nord/villard-reculas,3058,Villard Reculas,France,FR,alpes-du-nord,alpes-du-nord,alpin,https://www.skiinfo.fr/alpes-du-nord/villard-reculas/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-sud/abries,2134,Abriès en Queyras,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/abries/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/aiguilles,2625,Aiguilles en Queyras,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/aiguilles/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/ancelle,2342,Ancelle,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/ancelle/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/arvieux,2650,Arvieux en Queyras,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/arvieux/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/auron,2460,Auron,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/auron/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-sud/beuil-les-launes,1945,Beuil les Launes,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/beuil-les-launes/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/ceillac,3023,Ceillac en Queyras,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/ceillac/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/chabanon,2242,Chabanon,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/chabanon/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/chaillol,3024,Chaillol,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/chaillol/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/crevoux,2161,Crévoux,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/crevoux/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/greolieres-audibergue,2014,Gréolières les Neiges,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/greolieres-audibergue/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/isola-2000,586,Isola 2000,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/isola-2000/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-sud/la-colmiane,3028,La Colmiane,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/la-colmiane/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/la-grave-la-meije,1931,La Grave la Meije,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/la-grave-la-meije/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/larche,3562,Larche,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/larche/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+alpes-du-sud/laudibergue-la-mouliere,3444,L'Audibergue - La Moulière,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/laudibergue-la-mouliere/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/laye-en-champsaur,2764,Laye en Champsaur,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/laye-en-champsaur/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/le-chazelet,3568,Le Chazelet,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/le-chazelet/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/le-grand-puy,3560,Le Grand Puy,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/le-grand-puy/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+alpes-du-sud/les-orres,2104,Les Orres,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/les-orres/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/molines-en-queyras,2571,Molines en Queyras,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/molines-en-queyras/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/montgenevre,1685,Montgenèvre,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/montgenevre/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-sud/orcieres,2821,Orcières Merlette,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/orcieres/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/pelvoux-vallouise,2200,Pelvoux-Vallouise,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/pelvoux-vallouise/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/praloup,2482,Praloup,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/praloup/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/puy-saint-vincent,2330,Puy-Saint-Vincent,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/puy-saint-vincent/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+alpes-du-sud/reallon,1796,Réallon,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/reallon/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/risoul,2397,Risoul,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/risoul/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-sud/ristolas,1938,Ristolas en Queyras,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/ristolas/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/roubion-les-buisses,1968,Roubion - Les Buisses,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/roubion-les-buisses/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/saint-jean-montclar,2665,Montclar les 2 vallées,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/saint-jean-montclar/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/saint-leger-les-melezes,2492,Saint Léger les Mélèzes,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/saint-leger-les-melezes/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/saint-veran,3054,Saint Véran,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/saint-veran/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/sainte-anne-la-condamine,2529,Sainte Anne la Condamine,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/sainte-anne-la-condamine/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/sauze-supersauze,1692,Sauze Super Sauze,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/sauze-supersauze/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/serre-chevalier,603,Serre Chevalier,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/serre-chevalier/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-sud/serre-eyraud,2720,Serre Eyraud,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/serre-eyraud/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/superdevoluy-la-joue-du-loup,1741,Superdévoluy / La Joue du Loup,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/superdevoluy-la-joue-du-loup/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/turini-camp-dargent,2428,Turini Camp d'Argent ,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/turini-camp-dargent/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/val-dallos-la-foux-le-seignus,2021,Val d'Allos,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/val-dallos-la-foux-le-seignus/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/val-pelens,3564,Val Pelens,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/val-pelens/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/valberg,2699,Valberg,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/valberg/bulletin-neige,BASE,2026-12-11,CLOSED
+alpes-du-sud/vars,591,Vars,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/vars/bulletin-neige,BASE,2026-12-11,OPEN
+alpes-du-sud/ventoux-mont-serein,1892,Ventoux - Mont Serein,France,FR,alpes-du-sud,alpes-du-sud,alpin,https://www.skiinfo.fr/alpes-du-sud/ventoux-mont-serein/bulletin-neige,BASE,2026-12-11,CLOSED
+basse-autriche/aichelberglifte-karlstift,1879,Aichelberglifte Karlstift,Autriche,AT,basse-autriche,basse-autriche,bordure,https://www.skiinfo.fr/basse-autriche/aichelberglifte-karlstift/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+basse-autriche/annaberg,2565,Annaberg,Autriche,AT,basse-autriche,basse-autriche,bordure,https://www.skiinfo.fr/basse-autriche/annaberg/bulletin-neige,BASE,2026-12-11,OPEN
+basse-autriche/forsteralm,2592,Forsteralm,Autriche,AT,basse-autriche,haute-autriche,bordure,https://www.skiinfo.fr/basse-autriche/forsteralm/bulletin-neige,BASE,2026-12-11,CLOSED
+basse-autriche/harmanschlag,2230,Arralifte Harmanschlag,Autriche,AT,basse-autriche,basse-autriche,bordure,https://www.skiinfo.fr/basse-autriche/harmanschlag/bulletin-neige,BASE,2026-12-11,CLOSED
+basse-autriche/hochkar,1771,Hochkar,Autriche,AT,basse-autriche,basse-autriche,bordure,https://www.skiinfo.fr/basse-autriche/hochkar/bulletin-neige,BASE,2026-12-11,OPEN
+basse-autriche/jauerling,2798,Jauerling,Autriche,AT,basse-autriche,basse-autriche,bordure,https://www.skiinfo.fr/basse-autriche/jauerling/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+basse-autriche/koenigsberg-hollenstein-ybbs,2272,Königsberg - Hollenstein/Ybbs,Autriche,AT,basse-autriche,basse-autriche,bordure,https://www.skiinfo.fr/basse-autriche/koenigsberg-hollenstein-ybbs/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+basse-autriche/lackenhof-otscher,1755,Lackenhof - Ötscher,Autriche,AT,basse-autriche,basse-autriche,bordure,https://www.skiinfo.fr/basse-autriche/lackenhof-otscher/bulletin-neige,BASE,2026-12-11,OPEN
+basse-autriche/mitterbach-am-erlaufsee,2231,Gemeindealpe - Mitterbach,Autriche,AT,basse-autriche,basse-autriche,bordure,https://www.skiinfo.fr/basse-autriche/mitterbach-am-erlaufsee/bulletin-neige,BASE,2026-12-11,OPEN
+basse-autriche/moenichkirchen-mariensee,1712,Mönichkirchen - Mariensee,Autriche,AT,basse-autriche,basse-autriche,bordure,https://www.skiinfo.fr/basse-autriche/moenichkirchen-mariensee/bulletin-neige,BASE,2026-12-11,CLOSED
+basse-autriche/muggendorf,1871,Unterberg - Pernitz,Autriche,AT,basse-autriche,basse-autriche,bordure,https://www.skiinfo.fr/basse-autriche/muggendorf/bulletin-neige,BASE,2026-12-11,CLOSED
+basse-autriche/puchberg-am-schneeberg,2227,Puchberg am Schneeberg,Autriche,AT,basse-autriche,basse-autriche,bordure,https://www.skiinfo.fr/basse-autriche/puchberg-am-schneeberg/bulletin-neige,BASE,2026-12-11,CLOSED
+basse-autriche/semmering,2561,Zauberberg Semmering,Autriche,AT,basse-autriche,basse-autriche,bordure,https://www.skiinfo.fr/basse-autriche/semmering/bulletin-neige,BASE,2026-12-11,OPEN
+canton-de-vaud/leysin,646,Leysin - Les Mosses - La Lécherette,Suisse,CH,canton-de-vaud,canton-de-vaud,bordure,https://www.skiinfo.fr/canton-de-vaud/leysin/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+carinthie/ankogel,2243,Ankogel,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/ankogel/bulletin-neige,BASE,2026-12-11,CLOSED
+carinthie/bad-kleinkirchheim,518,Bad Kleinkirchheim,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/bad-kleinkirchheim/bulletin-neige,BASE,2026-12-11,OPEN
+carinthie/bodental,2575,Bodental,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/bodental/bulletin-neige,BASE,2026-12-11,CLOSED
+carinthie/dreilandereck,2259,Dreiländereck,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/dreilandereck/bulletin-neige,BASE,2026-12-11,CLOSED
+carinthie/falkert,1307,Falkert,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/falkert/bulletin-neige,BASE,2026-12-11,CLOSED
+carinthie/flattnitz,1942,Flattnitz,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/flattnitz/bulletin-neige,BASE,2026-12-11,CLOSED
+carinthie/gerlitzen,2450,Gerlitzen,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/gerlitzen/bulletin-neige,BASE,2026-12-11,OPEN
+carinthie/glacier-du-moelltal,726,Glacier du Mölltal,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/glacier-du-moelltal/bulletin-neige,BASE,2026-12-11,OPEN
+carinthie/goldeck-bergbahnen,2598,Goldeck Bergbahnen,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/goldeck-bergbahnen/bulletin-neige,BASE,2026-12-11,CLOSED
+carinthie/heiligenblut,2081,Heiligenblut - Grossglockner,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/heiligenblut/bulletin-neige,BASE,2026-12-11,CLOSED
+carinthie/innerkrems,1902,Innerkrems,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/innerkrems/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+carinthie/katschberg,2668,Katschberg,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/katschberg/bulletin-neige,BASE,2026-12-11,OPEN
+carinthie/klippitztoerl,725,Klippitztörl,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/klippitztoerl/bulletin-neige,BASE,2026-12-11,OPEN
+carinthie/koralpe,2189,Koralpe,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/koralpe/bulletin-neige,BASE,2026-12-11,OPEN
+carinthie/kotschach-mauthen,1967,Kötschach - Mauthen,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/kotschach-mauthen/bulletin-neige,BASE,2026-12-11,CLOSED
+carinthie/nassfeld-hermagor,727,Nassfeld Hermagor,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/nassfeld-hermagor/bulletin-neige,BASE,2026-12-11,OPEN
+carinthie/petzen,2030,Petzen,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/petzen/bulletin-neige,BASE,2026-12-11,CLOSED
+carinthie/simonhoehe,2758,Simonhöhe,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/simonhoehe/bulletin-neige,BASE,2026-12-11,CLOSED
+carinthie/sirnitz-albeck-hochrindl,2100,Hochrindl,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/sirnitz-albeck-hochrindl/bulletin-neige,BASE,2026-12-11,OPEN
+carinthie/weinebene,2326,Weinebene,Autriche,AT,carinthie,carinthie,alpin,https://www.skiinfo.fr/carinthie/weinebene/bulletin-neige,BASE,2026-12-11,CLOSED
+fribourg/bulle-la-chia,1192,Bulle - La Chia,Suisse,CH,fribourg,fribourg,bordure,https://www.skiinfo.fr/fribourg/bulle-la-chia/bulletin-neige,BASE,2026-12-11,CLOSED
+fribourg/charmey,1193,Charmey - Vounetse,Suisse,CH,fribourg,fribourg,bordure,https://www.skiinfo.fr/fribourg/charmey/bulletin-neige,BASE,2026-12-11,CLOSED
+fribourg/jaun,1195,Jaun,Suisse,CH,fribourg,fribourg,bordure,https://www.skiinfo.fr/fribourg/jaun/bulletin-neige,BASE,2026-12-11,CLOSED
+fribourg/la-berra-la-roche,1191,La Berra - La Roche,Suisse,CH,fribourg,fribourg,bordure,https://www.skiinfo.fr/fribourg/la-berra-la-roche/bulletin-neige,BASE,2026-12-11,CLOSED
+fribourg/les-paccots,1198,Les Paccots,Suisse,CH,fribourg,fribourg,bordure,https://www.skiinfo.fr/fribourg/les-paccots/bulletin-neige,BASE,2026-12-11,CLOSED
+fribourg/moleson-gruyeres,1266,Moléson - Gruyères,Suisse,CH,fribourg,fribourg,bordure,https://www.skiinfo.fr/fribourg/moleson-gruyeres/bulletin-neige,BASE,2026-12-11,CLOSED
+fribourg/ottenleue,1271,Ottenleue,Suisse,CH,fribourg,fribourg,bordure,https://www.skiinfo.fr/fribourg/ottenleue/bulletin-neige,BASE,2026-12-11,CLOSED
+fribourg/schwarzsee,1200,Schwarzsee,Suisse,CH,fribourg,fribourg,bordure,https://www.skiinfo.fr/fribourg/schwarzsee/bulletin-neige,BASE,2026-12-11,CLOSED
+frioul/forni-di-sopra,2714,Forni di Sopra,Italie,IT,frioul,frioul,alpin,https://www.skiinfo.fr/frioul/forni-di-sopra/bulletin-neige,BASE,2026-12-11,CLOSED
+frioul/piancavallo,1751,Piancavallo,Italie,IT,frioul,frioul,alpin,https://www.skiinfo.fr/frioul/piancavallo/bulletin-neige,BASE,2026-12-11,CLOSED
+frioul/ravascletto-zoncolan,2166,Ravascletto / Zoncolan,Italie,IT,frioul,frioul,alpin,https://www.skiinfo.fr/frioul/ravascletto-zoncolan/bulletin-neige,BASE,2026-12-11,CLOSED
+frioul/sappada,2733,Sappada,Italie,IT,frioul,frioul,alpin,https://www.skiinfo.fr/frioul/sappada/bulletin-neige,BASE,2026-12-11,CLOSED
+frioul/sauris,3637,Sauris,Italie,IT,frioul,frioul,alpin,https://www.skiinfo.fr/frioul/sauris/bulletin-neige,BASE,2026-12-11,CLOSED
+frioul/sella-nevea,2180,Sella Nevea,Italie,IT,frioul,frioul,alpin,https://www.skiinfo.fr/frioul/sella-nevea/bulletin-neige,BASE,2026-12-11,OPEN
+frioul/tarvisio,3111,Tarvisio,Italie,IT,frioul,frioul,alpin,https://www.skiinfo.fr/frioul/tarvisio/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/3-zinnen-dolomites,1961,3 Zinnen Dolomites,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/3-zinnen-dolomites/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/alpe-di-siusi-seiser-alm,1781,Alpe di Siusi / Seiser Alm,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/alpe-di-siusi-seiser-alm/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/alta-badia,2593,Alta Badia,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/alta-badia/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/belpiano,3381,Belpiano,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/belpiano/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/carezza-karersee,2102,Carezza Dolomites,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/carezza-karersee/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/centro-sciistico-plan-pfelders,1723,Plan Val Passiria / Pfelders,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/centro-sciistico-plan-pfelders/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/corno-del-renon-rittern-horn,2251,Corno del Renon / Rittner Horn,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/corno-del-renon-rittern-horn/bulletin-neige,BASE,2026-12-11,CLOSED
+haut-adige/funivie-speikboden-berg-speikboden,3108,Fun. Speikboden / Berg. Speikboden,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/funivie-speikboden-berg-speikboden/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/gitschberg-maranza-jochtal-valles,2597,Gitschberg/Maranza - Jochtal/Valles,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/gitschberg-maranza-jochtal-valles/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/klausberg,3397,Klausberg,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/klausberg/bulletin-neige,BASE,2026-12-11,CLOSED
+haut-adige/ladurns-colle-isarco,3084,Ladurns,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/ladurns-colle-isarco/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/malga-san-valentino-haideralm,2032,Malga San Valentino / Haideralm,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/malga-san-valentino-haideralm/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/merano-2000-meran-2000,2628,Merano 2000 / Meran 2000,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/merano-2000-meran-2000/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/monte-cavallo-rosskopf-vipiteno,2775,Vipiteno - Monte Cavallo - Rosskopf,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/monte-cavallo-rosskopf-vipiteno/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/pampeago-predazzo-obereggen,2270,Latemar Dolomites,Italie,IT,haut-adige,trentin,alpin,https://www.skiinfo.fr/haut-adige/pampeago-predazzo-obereggen/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/plan-de-corones-kronplatz,2290,Plan de Corones / Kronplatz,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/plan-de-corones-kronplatz/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/plose-bressanone,2801,Plose – Brixen,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/plose-bressanone/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/racines-giovo,2635,Racines - Giovo,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/racines-giovo/bulletin-neige,BASE,2026-12-11,CLOSED
+haut-adige/san-valentino-alla-muta,2596,San Valentino alla Muta,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/san-valentino-alla-muta/bulletin-neige,BASE,2026-12-11,CLOSED
+haut-adige/san-vigilio-di-marebbe,3105,San Vigilio di Marebbe,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/san-vigilio-di-marebbe/bulletin-neige,BASE,2026-12-11,CLOSED
+haut-adige/solda-sulden,1745,Solda / Sulden,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/solda-sulden/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/trafoi,2293,Trafoi,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/trafoi/bulletin-neige,BASE,2026-12-11,CLOSED
+haut-adige/val-dultimo-schwemmalm,3118,Val d'Ultimo / Schwemmalm,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/val-dultimo-schwemmalm/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/val-gardena,1610,Val Gardena - Gröden,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/val-gardena/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/val-sarentino-reinswald,1728,Val Sarentino / Reinswald,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/val-sarentino-reinswald/bulletin-neige,BASE,2026-12-11,CLOSED
+haut-adige/val-senales-schnals,2694,Val Senales / Schnalstal,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/val-senales-schnals/bulletin-neige,BASE,2026-12-11,OPEN
+haut-adige/vallelunga-maseben,3120,Vallelunga / Maseben,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/vallelunga-maseben/bulletin-neige,BASE,2026-12-11,CLOSED
+haut-adige/watles,3122,Watles,Italie,IT,haut-adige,haut-adige,alpin,https://www.skiinfo.fr/haut-adige/watles/bulletin-neige,BASE,2026-12-11,CLOSED
+haute-autriche/altmunster,1825,Hochlecken Skilifte,Autriche,AT,haute-autriche,haute-autriche,bordure,https://www.skiinfo.fr/haute-autriche/altmunster/bulletin-neige,BASE,2026-12-11,CLOSED
+haute-autriche/dachstein-west,2685,Dachstein West,Autriche,AT,haute-autriche,haute-autriche,bordure,https://www.skiinfo.fr/haute-autriche/dachstein-west/bulletin-neige,BASE,2026-12-11,OPEN
+haute-autriche/feuerkogel,2689,Feuerkogel,Autriche,AT,haute-autriche,haute-autriche,bordure,https://www.skiinfo.fr/haute-autriche/feuerkogel/bulletin-neige,BASE,2026-12-11,CLOSED
+haute-autriche/freesports-arena-krippenstein,2034,Freesports Arena Dachstein Krippenstein,Autriche,AT,haute-autriche,haute-autriche,bordure,https://www.skiinfo.fr/haute-autriche/freesports-arena-krippenstein/bulletin-neige,BASE,2026-12-11,CLOSED
+haute-autriche/glasenberg-maria-neustift,2924,Glasenberg - Maria Neustift,Autriche,AT,haute-autriche,haute-autriche,bordure,https://www.skiinfo.fr/haute-autriche/glasenberg-maria-neustift/bulletin-neige,BASE,2026-12-11,CLOSED
+haute-autriche/hinterstoder,2105,Hinterstoder,Autriche,AT,haute-autriche,haute-autriche,bordure,https://www.skiinfo.fr/haute-autriche/hinterstoder/bulletin-neige,BASE,2026-12-11,OPEN
+haute-autriche/hochficht-boehmerwald,2261,Hochficht Böhmerwald,Autriche,AT,haute-autriche,haute-autriche,bordure,https://www.skiinfo.fr/haute-autriche/hochficht-boehmerwald/bulletin-neige,BASE,2026-12-11,OPEN
+haute-autriche/kasberg-gruenau,2035,Kasberg - Grünau,Autriche,AT,haute-autriche,haute-autriche,bordure,https://www.skiinfo.fr/haute-autriche/kasberg-gruenau/bulletin-neige,BASE,2026-12-11,CLOSED
+haute-autriche/schilifte-kirchschlag,1962,Schilifte Kirchschlag,Autriche,AT,haute-autriche,haute-autriche,bordure,https://www.skiinfo.fr/haute-autriche/schilifte-kirchschlag/bulletin-neige,BASE,2026-12-11,CLOSED
+haute-autriche/st-georgen-am-walde,2129,St. Georgen am Walde - Schorschi Lift,Autriche,AT,haute-autriche,haute-autriche,bordure,https://www.skiinfo.fr/haute-autriche/st-georgen-am-walde/bulletin-neige,BASE,2026-12-11,CLOSED
+haute-autriche/sternstein-lifte,2576,Sternstein Lifte,Autriche,AT,haute-autriche,haute-autriche,bordure,https://www.skiinfo.fr/haute-autriche/sternstein-lifte/bulletin-neige,BASE,2026-12-11,OPEN
+haute-autriche/wurzeralm,737,Wurzeralm,Autriche,AT,haute-autriche,haute-autriche,bordure,https://www.skiinfo.fr/haute-autriche/wurzeralm/bulletin-neige,BASE,2026-12-11,CLOSED
+lac-leman/les-avants,1220,Les Avants,Suisse,CH,lac-leman,canton-de-vaud,bordure,https://www.skiinfo.fr/lac-leman/les-avants/bulletin-neige,BASE,2026-12-11,CLOSED
+lac-leman/les-diablerets,3360,Les Diablerets,Suisse,CH,lac-leman,canton-de-vaud,bordure,https://www.skiinfo.fr/lac-leman/les-diablerets/bulletin-neige,BASE,2026-12-11,OPEN
+lac-leman/les-pleiades,1803,Les Pléiades,Suisse,CH,lac-leman,canton-de-vaud,bordure,https://www.skiinfo.fr/lac-leman/les-pleiades/bulletin-neige,BASE,2026-12-11,CLOSED
+lac-leman/rochers-de-naye-caux,1223,Rochers de Naye - Caux,Suisse,CH,lac-leman,canton-de-vaud,bordure,https://www.skiinfo.fr/lac-leman/rochers-de-naye-caux/bulletin-neige,BASE,2026-12-11,CLOSED
+lac-leman/villars-gryon,648,Villars - Gryon,Suisse,CH,lac-leman,canton-de-vaud,bordure,https://www.skiinfo.fr/lac-leman/villars-gryon/bulletin-neige,BASE,2026-12-11,OPEN
+les-grisons/andermatt-sedrun,616,Andermatt,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/andermatt-sedrun/bulletin-neige,BASE,2026-12-11,OPEN
+les-grisons/arosa-lenzerheide,629,Arosa Lenzerheide,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/arosa-lenzerheide/bulletin-neige,BASE,2026-12-11,OPEN
+les-grisons/avers,1096,Avers,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/avers/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/berguen,2929,Bergün - Filisur,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/berguen/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/bivio,2376,Bivio,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/bivio/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/brigels-breil,1099,Brigels - Breil,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/brigels-breil/bulletin-neige,BASE,2026-12-11,OPEN
+les-grisons/chur,1100,Chur,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/chur/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+les-grisons/corvatsch,641,Corvatsch - Sils - Silvaplana,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/corvatsch/bulletin-neige,BASE,2026-12-11,OPEN
+les-grisons/davos-klosters,630,Davos Klosters,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/davos-klosters/bulletin-neige,BASE,2026-12-11,OPEN
+les-grisons/diavolezza-lagalb,635,Diavolezza - Pontresina,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/diavolezza-lagalb/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/disentis-3000,631,Disentis 3000,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/disentis-3000/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+les-grisons/engadin-st-moritz,424,Engadin St. Moritz,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/engadin-st-moritz/bulletin-neige,BASE,2026-12-11,OPEN
+les-grisons/fideris,1101,Fideris,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/fideris/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/gruesch-danusa,1102,Grüsch-Danusa,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/gruesch-danusa/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+les-grisons/la-punt,1124,La Punt,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/la-punt/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/laax,632,Laax,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/laax/bulletin-neige,BASE,2026-12-11,OPEN
+les-grisons/obersaxen-mundaun,1114,Obersaxen - Val Lumnezia,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/obersaxen-mundaun/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/samedan,1109,Samedan,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/samedan/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/samnaun,636,Samnaun,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/samnaun/bulletin-neige,BASE,2026-12-11,OPEN
+les-grisons/sarn-heinzenberg,1110,Sarn - Heinzenberg,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/sarn-heinzenberg/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/savognin,638,Savognin,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/savognin/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+les-grisons/scuol,639,Scuol,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/scuol/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/spluegen,642,Splügen,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/spluegen/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/st-antoenien,1120,St. Antönien,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/st-antoenien/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/st-moritz,1107,St. Moritz,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/st-moritz/bulletin-neige,BASE,2026-12-11,OPEN
+les-grisons/st-peter-hochwang,1108,St. Peter - Pagig,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/st-peter-hochwang/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/tschappina-heinzenberg,1112,Tschappina Heinzenberg,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/tschappina-heinzenberg/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/tschiertschen,1113,Tschiertschen,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/tschiertschen/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/val-muestair,1115,Val Mustair,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/val-muestair/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/vals,1116,Vals,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/vals/bulletin-neige,BASE,2026-12-11,CLOSED
+les-grisons/zuoz,1118,Zuoz,Suisse,CH,les-grisons,les-grisons,alpin,https://www.skiinfo.fr/les-grisons/zuoz/bulletin-neige,BASE,2026-12-11,CLOSED
+liechtenstein/malbun-steg-fl,625,Malbun - Steg FL,Liechtenstein,LI,liechtenstein,liechtenstein,alpin,https://www.skiinfo.fr/liechtenstein/malbun-steg-fl/bulletin-neige,BASE,2026-12-11,CLOSED
+ligurie/monesi-di-triora,2340,Monesi di Triora,Italie,IT,ligurie,ligurie,bordure,https://www.skiinfo.fr/ligurie/monesi-di-triora/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/alpe-di-paglio,3065,Pian delle Betulle - Alpe di Paglio,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/alpe-di-paglio/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/alpe-giumello,3064,Alpe Giumello,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/alpe-giumello/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/aprica,2455,Aprica,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/aprica/bulletin-neige,BASE,2026-12-11,NOT_REPORTED
+lombardie/bagolino-gaver,3379,Bagolino - Gaver,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/bagolino-gaver/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/bobbio-valtorta,1688,Piani di Bobbio e Valtorta,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/bobbio-valtorta/bulletin-neige,BASE,2026-12-11,OPEN
+lombardie/bormio,2407,Bormio,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/bormio/bulletin-neige,BASE,2026-12-11,OPEN
+lombardie/borno,2633,Borno,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/borno/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/caspoggio-valmalenco,2672,Caspoggio - Valmalenco,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/caspoggio-valmalenco/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/chiesa-valmalenco,2584,Chiesa Valmalenco,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/chiesa-valmalenco/bulletin-neige,BASE,2026-12-11,OPEN
+lombardie/colere,2655,Colere,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/colere/bulletin-neige,BASE,2026-12-11,OPEN
+lombardie/foppolo-carona-brembo-ski,1714,Foppolo - Carona - Brembo Ski,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/foppolo-carona-brembo-ski/bulletin-neige,BASE,2026-12-11,OPEN
+lombardie/livigno,1326,Livigno,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/livigno/bulletin-neige,BASE,2026-12-11,OPEN
+lombardie/lizzola,2711,Lizzola,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/lizzola/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/madesimo,2448,Madesimo,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/madesimo/bulletin-neige,BASE,2026-12-11,OPEN
+lombardie/maniva,3618,Maniva Ski,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/maniva/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/monte-san-primo,3635,Monte San Primo,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/monte-san-primo/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/montecampione-bovegno,2778,Montecampione,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/montecampione-bovegno/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/passo-stelvio,3359,Passo Stelvio,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/passo-stelvio/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/pescegallo-valgerola,2517,Pescegallo - Valgerola,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/pescegallo-valgerola/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/piazzatorre,2763,Piazzatorre,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/piazzatorre/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/presolana-monte-pora,1798,Monte Pora,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/presolana-monte-pora/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/san-colombano,1811,San Colombano,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/san-colombano/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/santa-caterina,2008,Santa Caterina Valfurva,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/santa-caterina/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/spiazzi-di-gromo,2600,Spiazzi di Gromo,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/spiazzi-di-gromo/bulletin-neige,BASE,2026-12-11,CLOSED
+lombardie/teglio,3112,Teglio,Italie,IT,lombardie,lombardie,alpin,https://www.skiinfo.fr/lombardie/teglio/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/bad-kohlgrub-hoernle,1978,Bad Kohlgrub - Hörnle,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/bad-kohlgrub-hoernle/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/bad-wiessee,2437,Bad Wiessee,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/bad-wiessee/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/blomberg,2268,Blomberg,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/blomberg/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/brauneck-wegscheid,2495,Skiregion Brauneck - Wegscheid,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/brauneck-wegscheid/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/dammkar-karwendel,2989,Dammkar - Karwendel,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/dammkar-karwendel/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/garmisch-classic-skigebiet,2748,Garmisch Classic - Garmisch-Partenkirchen,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/garmisch-classic-skigebiet/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/goetschen-skizentrum,2969,Götschen Skizentrum,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/goetschen-skizentrum/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/hirschberglifte-kreuth,1701,Hirschberglifte Kreuth,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/hirschberglifte-kreuth/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/hochfelln,2057,Hochfelln,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/hochfelln/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/hochschwarzeck,2497,Hochschwarzeck,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/hochschwarzeck/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/inzell-kessellifte,1758,Inzell Kessellifte,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/inzell-kessellifte/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/jenner,2265,Jenner,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/jenner/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/kampenwand,2590,Kampenwand,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/kampenwand/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/kranzberg,2016,Kranzberg - Mittenwald,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/kranzberg/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/laber,2990,Laber - Oberammergau,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/laber/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/oberaudorf-hocheck,2747,Oberaudorf - Hocheck,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/oberaudorf-hocheck/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/obersalzberg,2703,Obersalzberg,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/obersalzberg/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/oedberglift,2417,Gmund,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/oedberglift/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/reit-im-winkl-winklmoosalm,1703,Winklmoosalm - Reit im Winkl,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/reit-im-winkl-winklmoosalm/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+oberbayern/rossfeld-oberau,2999,Rossfeld Oberau,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/rossfeld-oberau/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/rottach-egern,2520,Rottach - Egern,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/rottach-egern/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/ruhpolding,2056,Ruhpolding,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/ruhpolding/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/spitzingsee-tegernsee,2572,Spitzingsee - Tegernsee,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/spitzingsee-tegernsee/bulletin-neige,BASE,2026-12-11,OPEN
+oberbayern/steckenberg,3008,Steckenberg Unterammergau,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/steckenberg/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/sudelfeld,2205,Sudelfeld,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/sudelfeld/bulletin-neige,BASE,2026-12-11,OPEN
+oberbayern/wendelstein,2968,Wendelstein,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/wendelstein/bulletin-neige,BASE,2026-12-11,CLOSED
+oberbayern/zugspitze,2904,Zugspitze,Allemagne,DE,oberbayern,oberbayern,alpin,https://www.skiinfo.fr/oberbayern/zugspitze/bulletin-neige,BASE,2026-12-11,OPEN
+oberland-bernois/adelboden,606,Adelboden,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/adelboden/bulletin-neige,BASE,2026-12-11,OPEN
+oberland-bernois/aeschi,1171,Aeschi,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/aeschi/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/beatenberg,607,Beatenberg,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/beatenberg/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/boltigen,1179,Boltigen,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/boltigen/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/brienz-axalp,1172,Brienz - Axalp,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/brienz-axalp/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/chateau-doex,644,Château d'Oex,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/chateau-doex/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+oberland-bernois/diemtigtal-grimmialp,1186,Diemtigtal - Grimmialp,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/diemtigtal-grimmialp/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/diemtigtal-springenboden,1188,Diemtigtal - Springenboden,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/diemtigtal-springenboden/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/diemtigtal-wiriehorn,1173,Diemtigtal - Wiriehorn,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/diemtigtal-wiriehorn/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/eriz,1174,Eriz,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/eriz/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/frutigen,1176,Frutigen,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/frutigen/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/grindelwald-wengen,615,Grindelwald - Wengen,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/grindelwald-wengen/bulletin-neige,BASE,2026-12-11,OPEN
+oberland-bernois/gstaad,609,Gstaad,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/gstaad/bulletin-neige,BASE,2026-12-11,OPEN
+oberland-bernois/gstaad-glacier-3000,645,Glacier 3000,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/gstaad-glacier-3000/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+oberland-bernois/gstaad-saanen-rougemont,2044,Gstaad - Saanen - Rougemont,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/gstaad-saanen-rougemont/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/habkern,1178,Habkern,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/habkern/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/kandersteg,610,Kandersteg,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/kandersteg/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/kiental,1180,Kiental,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/kiental/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/lenk-im-simmental,611,Lenk,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/lenk-im-simmental/bulletin-neige,BASE,2026-12-11,OPEN
+oberland-bernois/les-pres-dorvin,1210,Les Prés d'Orvin,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/les-pres-dorvin/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/meiringen-hasliberg,612,Meiringen - Hasliberg,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/meiringen-hasliberg/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+oberland-bernois/muerren-schilthorn,613,Mürren - Schilthorn,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/muerren-schilthorn/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+oberland-bernois/rossberg-oberwil,2649,Rossberg Oberwil,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/rossberg-oberwil/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/saanenmoeser,2553,Saanenmöser,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/saanenmoeser/bulletin-neige,BASE,2026-12-11,CLOSED
+oberland-bernois/schwanden-sigriswil,1184,Schwanden - Sigriswil,Suisse,CH,oberland-bernois,oberland-bernois,alpin,https://www.skiinfo.fr/oberland-bernois/schwanden-sigriswil/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/ala-di-stura,3061,Ala di Stura,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/ala-di-stura/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/alagna-valsesia,2619,Alagna Valsesia,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/alagna-valsesia/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+piemont/alpe-devero,1950,Alpe Devero,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/alpe-devero/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/alpe-di-mera,1941,Alpe di Mera,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/alpe-di-mera/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/alpette,3374,Alpette,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/alpette/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+piemont/argentera,3067,Argentera,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/argentera/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/artesina-mondole-ski,2196,Artesina - Mondolè ski,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/artesina-mondole-ski/bulletin-neige,BASE,2026-12-11,NOT_REPORTED
+piemont/bardonecchia,1605,Bardonecchia,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/bardonecchia/bulletin-neige,BASE,2026-12-11,OPEN
+piemont/bielmonte,2359,Bielmonte,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/bielmonte/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/canosio-pra-la-grangia,3073,Canosio - Pra La Grangia,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/canosio-pra-la-grangia/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/claviere,2260,Claviere - Vialattea,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/claviere/bulletin-neige,BASE,2026-12-11,OPEN
+piemont/crissolo-monviso-ski,3080,Crissolo - Monviso Ski,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/crissolo-monviso-ski/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/domobianca,2785,Domobianca,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/domobianca/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/entracque,3392,Entracque,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/entracque/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/frabosa-soprana-mondole-ski,2213,Frabosa Soprana - Mondolè Ski,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/frabosa-soprana-mondole-ski/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/garessio-2000,2052,Garéssio 2000,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/garessio-2000/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/limone-piemonte,2339,Limone Piemonte,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/limone-piemonte/bulletin-neige,BASE,2026-12-11,OPEN
+piemont/lurisia-monte-pigna,2710,Lurisia - Monte Pigna,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/lurisia-monte-pigna/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/macugnaga,1980,Macugnaga,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/macugnaga/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/mottarone,2621,Mottarone,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/mottarone/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/oropa-mucrone,3090,Oropa - Mucrone,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/oropa-mucrone/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/paesana-pian-mune,3410,Pian Munè - Paesana,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/paesana-pian-mune/bulletin-neige,BASE,2026-12-11,NOT_REPORTED
+piemont/pian-del-frais-di-chiomonte,3096,Pian del Frais di Chiomonte,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/pian-del-frais-di-chiomonte/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/pian-neiretto,3098,Pian Neiretto,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/pian-neiretto/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/pontechianale,3416,Pontechianale,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/pontechianale/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/pragelato,1609,Pragelato,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/pragelato/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/prali,3100,Prali,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/prali/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/prato-nevoso,2560,Prato Nevoso - Mondolè Ski,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/prato-nevoso/bulletin-neige,BASE,2026-12-11,OPEN
+piemont/rucas-di-bagnolo,3103,Rucas di Bagnolo,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/rucas-di-bagnolo/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/sampeyre,3104,Sampeyre,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/sampeyre/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/san-domenico-di-varzo,3427,San Domenico di Varzo,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/san-domenico-di-varzo/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/san-giacomo-di-roburent,2295,Sangiacomo di Roburent,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/san-giacomo-di-roburent/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/san-gree-di-viola,2487,St. Gréé di Viola,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/san-gree-di-viola/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/sansicario,1923,Sansicario - Cesana,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/sansicario/bulletin-neige,BASE,2026-12-11,OPEN
+piemont/sauze-doulx,1606,Sauze d'Oulx,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/sauze-doulx/bulletin-neige,BASE,2026-12-11,OPEN
+piemont/sestriere,1603,Sestrière,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/sestriere/bulletin-neige,BASE,2026-12-11,OPEN
+piemont/usseglio,3116,Usseglio,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/usseglio/bulletin-neige,BASE,2026-12-11,CLOSED
+piemont/valle-vigezzo,3095,Valle Vigezzo,Italie,IT,piemont,piemont,alpin,https://www.skiinfo.fr/piemont/valle-vigezzo/bulletin-neige,BASE,2026-12-11,CLOSED
+region-de-bern/bumbach-schangnau,1275,Bumbach Schangnau,Suisse,CH,region-de-bern,region-de-bern,bordure,https://www.skiinfo.fr/region-de-bern/bumbach-schangnau/bulletin-neige,BASE,2026-12-11,CLOSED
+region-de-bern/gurnigelbad-gantrisch,1270,Gurnigelbad - Gantrisch - Wasserscheide,Suisse,CH,region-de-bern,region-de-bern,bordure,https://www.skiinfo.fr/region-de-bern/gurnigelbad-gantrisch/bulletin-neige,BASE,2026-12-11,CLOSED
+region-de-bern/riffenmatt,2939,Riffenmatt,Suisse,CH,region-de-bern,region-de-bern,bordure,https://www.skiinfo.fr/region-de-bern/riffenmatt/bulletin-neige,BASE,2026-12-11,CLOSED
+region-de-bern/rueschegg-eywald,1273,Rüschegg - Eywald,Suisse,CH,region-de-bern,oberland-bernois,bordure,https://www.skiinfo.fr/region-de-bern/rueschegg-eywald/bulletin-neige,BASE,2026-12-11,CLOSED
+region-de-bern/schwarzenbuehl-selital,1274,Schwarzenbühl - Selital,Suisse,CH,region-de-bern,oberland-bernois,bordure,https://www.skiinfo.fr/region-de-bern/schwarzenbuehl-selital/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/abtenau,2171,Karkogel - Abtenau,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/abtenau/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/almenwelt-lofer,2667,Lofer - Almenwelt Lofer,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/almenwelt-lofer/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+salzbourg/arena-wildkogel,2068,Wildkogel-Arena,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/arena-wildkogel/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/bad-gastein-graukogel,525,Bad Gastein - Graukogel,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/bad-gastein-graukogel/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/bad-hofgastein,705,Bad Hofgastein,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/bad-hofgastein/bulletin-neige,BASE,2026-12-11,OPEN
+salzbourg/eben,2337,Eben - Monte Popolo,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/eben/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/fageralm-forstau,2774,Fageralm - Forstau,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/fageralm-forstau/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/fanningberg,2544,Fanningberg,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/fanningberg/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/filzmoos,527,Filzmoos Neuberg,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/filzmoos/bulletin-neige,BASE,2026-12-11,OPEN
+salzbourg/flachau,528,Flachau,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/flachau/bulletin-neige,BASE,2026-12-11,OPEN
+salzbourg/gaissau-hintersee,709,Gaißau Hintersee,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/gaissau-hintersee/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+salzbourg/glacier-weisssee-uttendorf,2079,Glacier Weißsee - Uttendorf,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/glacier-weisssee-uttendorf/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/goldegg,2566,Goldegg,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/goldegg/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+salzbourg/grossarltal-dorfgastein,2541,Dorfgastein - Großarltal,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/grossarltal-dorfgastein/bulletin-neige,BASE,2026-12-11,OPEN
+salzbourg/grosseck-speiereck,1993,Großeck - Speiereck,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/grosseck-speiereck/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/hallein-bad-durrnberg,2156,Hallein Dürrnberg - Zinkenlifte,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/hallein-bad-durrnberg/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/heutal,2552,Heutal,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/heutal/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/hochkoenig,531,Hochkönig,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/hochkoenig/bulletin-neige,BASE,2026-12-11,OPEN
+salzbourg/kitzsteinhorn-maiskogel-kaprun,529,Kitzsteinhorn Maiskogel - Kaprun,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/kitzsteinhorn-maiskogel-kaprun/bulletin-neige,BASE,2026-12-11,OPEN
+salzbourg/kleinarl-shuttleberg,2128,Shuttleberg Flachauwinkl - Kleinarl,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/kleinarl-shuttleberg/bulletin-neige,BASE,2026-12-11,OPEN
+salzbourg/obertauern,716,Obertauern,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/obertauern/bulletin-neige,BASE,2026-12-11,OPEN
+salzbourg/postalm,2768,Postalm,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/postalm/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/radstadt-altenmarkt,2309,Radstadt - Altenmarkt,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/radstadt-altenmarkt/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/rauris,2797,Rauris,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/rauris/bulletin-neige,BASE,2026-12-11,CLOSED
+salzbourg/saalbach-hinterglemm-leogang,534,Skicircus Saalbach Hinterglemm Leogang Fieberbrunn,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/saalbach-hinterglemm-leogang/bulletin-neige,BASE,2026-12-11,OPEN
+salzbourg/sportgastein,2928,Bad Gastein - Sportgastein,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/sportgastein/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+salzbourg/st-johann-alpendorf,2475,St. Johann - Alpendorf,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/st-johann-alpendorf/bulletin-neige,BASE,2026-12-11,OPEN
+salzbourg/wagrain,721,Wagrain,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/wagrain/bulletin-neige,BASE,2026-12-11,OPEN
+salzbourg/werfenweng,715,Werfenweng,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/werfenweng/bulletin-neige,BASE,2026-12-11,OPEN
+salzbourg/zauchensee,722,Zauchensee,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/zauchensee/bulletin-neige,BASE,2026-12-11,OPEN
+salzbourg/zell-am-see-schmittenhoehe,516,Zell am See - Schmittenhöhe,Autriche,AT,salzbourg,salzbourg,alpin,https://www.skiinfo.fr/salzbourg/zell-am-see-schmittenhoehe/bulletin-neige,BASE,2026-12-11,OPEN
+savoie/la-chevrerie,2671,Sollières - Sardières,France,FR,savoie,savoie,alpin,https://www.skiinfo.fr/savoie/la-chevrerie/bulletin-neige,BASE,2026-12-11,CLOSED
+slovenie/golte-mozirje,2766,Golte - Mozirje,Slovénie,SI,slovenie,slovenie,alpin,https://www.skiinfo.fr/slovenie/golte-mozirje/bulletin-neige,BASE,2026-12-11,OPEN
+slovenie/kanin-bovec,2387,Kanin - Bovec,Slovénie,SI,slovenie,slovenie,alpin,https://www.skiinfo.fr/slovenie/kanin-bovec/bulletin-neige,BASE,2026-12-11,OPEN
+slovenie/kope-ribnisko-pohorje,1964,Kope - Ribniško Pohorje,Slovénie,SI,slovenie,slovenie,alpin,https://www.skiinfo.fr/slovenie/kope-ribnisko-pohorje/bulletin-neige,BASE,2026-12-11,OPEN
+slovenie/kranjska-gora,2585,Kranjska Gora,Slovénie,SI,slovenie,slovenie,alpin,https://www.skiinfo.fr/slovenie/kranjska-gora/bulletin-neige,BASE,2026-12-11,OPEN
+slovenie/krvavec,2360,Krvavec,Slovénie,SI,slovenie,slovenie,alpin,https://www.skiinfo.fr/slovenie/krvavec/bulletin-neige,BASE,2026-12-11,OPEN
+slovenie/mariborsko-pohorje,2420,Mariborsko Pohorje,Slovénie,SI,slovenie,slovenie,alpin,https://www.skiinfo.fr/slovenie/mariborsko-pohorje/bulletin-neige,BASE,2026-12-11,OPEN
+slovenie/rogla,2425,Rogla,Slovénie,SI,slovenie,slovenie,alpin,https://www.skiinfo.fr/slovenie/rogla/bulletin-neige,BASE,2026-12-11,OPEN
+slovenie/smucarski-center-cerkno,2701,Smucarski Center Cerkno,Slovénie,SI,slovenie,slovenie,alpin,https://www.skiinfo.fr/slovenie/smucarski-center-cerkno/bulletin-neige,BASE,2026-12-11,CLOSED
+slovenie/stari-vrh-nad-skofja-loka,1830,Stari Vrh nad Skofja Loka,Slovénie,SI,slovenie,slovenie,alpin,https://www.skiinfo.fr/slovenie/stari-vrh-nad-skofja-loka/bulletin-neige,BASE,2026-12-11,CLOSED
+slovenie/velika-planina-kamnik,2786,Velika Planina - Kamnik,Slovénie,SI,slovenie,slovenie,alpin,https://www.skiinfo.fr/slovenie/velika-planina-kamnik/bulletin-neige,BASE,2026-12-11,CLOSED
+slovenie/vogel,2173,Bohinj - Vogel,Slovénie,SI,slovenie,slovenie,alpin,https://www.skiinfo.fr/slovenie/vogel/bulletin-neige,BASE,2026-12-11,CLOSED
+styrie/aflenzer-buergeralm,1780,Aflenzer Bürgeralm,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/aflenzer-buergeralm/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+styrie/alpl,1854,Alpl,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/alpl/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+styrie/gaaler-lifte,2168,Gaaler Lifte,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/gaaler-lifte/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/gaberl-stubalm,2537,Gaberl - Stubalpe,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/gaberl-stubalm/bulletin-neige,BASE,2026-12-11,CLOSED
+styrie/galsterbergalm,2546,Galsterbergalm,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/galsterbergalm/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/glacier-du-dachstein,1903,Glacier du Dachstein,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/glacier-du-dachstein/bulletin-neige,BASE,2026-12-11,CLOSED
+styrie/grebenzen-stlambrecht,2383,Grebenzen - St.Lambrecht,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/grebenzen-stlambrecht/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/hauereck-st-kathrein-hst,2329,Hauereck - St Kathrein am Hauenstein,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/hauereck-st-kathrein-hst/bulletin-neige,BASE,2026-12-11,CLOSED
+styrie/hauser-kaibling-haus-im-ennstal,2356,Hauser Kaibling - Haus im Ennstal,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/hauser-kaibling-haus-im-ennstal/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/hebalm,2730,Klug Lifte - Hebalm,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/hebalm/bulletin-neige,BASE,2026-12-11,CLOSED
+styrie/hohentauern,2783,Hohentauern,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/hohentauern/bulletin-neige,BASE,2026-12-11,CLOSED
+styrie/kaiserau,2325,Kaiserau,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/kaiserau/bulletin-neige,BASE,2026-12-11,CLOSED
+styrie/kreischberg,2494,Kreischberg,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/kreischberg/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/lachtal,2673,Lachtal,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/lachtal/bulletin-neige,BASE,2026-12-11,CLOSED
+styrie/loser-sandling-altaussee,2659,Loser - Altaussee,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/loser-sandling-altaussee/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/mariazeller-buergeralpe,1985,Mariazeller Bürgeralpe,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/mariazeller-buergeralpe/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+styrie/modriach-winkel-hoislifte,2153,Modriach-Winkel Hoislifte,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/modriach-winkel-hoislifte/bulletin-neige,BASE,2026-12-11,CLOSED
+styrie/niederalpl,2741,Niederalpl,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/niederalpl/bulletin-neige,BASE,2026-12-11,CLOSED
+styrie/planneralm,1710,Planneralm,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/planneralm/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/prabichl,2031,Präbichl,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/prabichl/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/ramsau,730,Ramsau,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/ramsau/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/reiteralm-pichl-mandling,731,Reiteralm - Pichl - Mandling,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/reiteralm-pichl-mandling/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/rieseralm,1886,Rieseralm - Obdach,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/rieseralm/bulletin-neige,BASE,2026-12-11,CLOSED
+styrie/riesneralm,2206,Riesneralm,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/riesneralm/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/salzstiegl,1927,Salzstiegl,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/salzstiegl/bulletin-neige,BASE,2026-12-11,CLOSED
+styrie/schladming-dachstein-stoderzinken,1860,Schladming Dachstein - Stoderzinken,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/schladming-dachstein-stoderzinken/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+styrie/schladming-planai-hochwurzen,349,Schladming - Planai - Hochwurzen,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/schladming-planai-hochwurzen/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/skiarena-lammeralm,1888,Skiarena Lammeralm,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/skiarena-lammeralm/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+styrie/sonnberglifte,1715,Sonnberglifte Wald am Schoberpass,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/sonnberglifte/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+styrie/stuhleck-semmering,2204,Stuhleck - Semmering,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/stuhleck-semmering/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/tauplitzalm,719,Tauplitzalm,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/tauplitzalm/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/teichalmlifte,2632,Teichalmlifte,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/teichalmlifte/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+styrie/turracher-hoehe,733,Turracher Höhe,Autriche,AT,styrie,carinthie,alpin,https://www.skiinfo.fr/styrie/turracher-hoehe/bulletin-neige,BASE,2026-12-11,OPEN
+styrie/veitsch-brunnalm,2923,Veitsch - Brunnalm,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/veitsch-brunnalm/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+styrie/wenigzell,2718,Wenigzell,Autriche,AT,styrie,styrie,alpin,https://www.skiinfo.fr/styrie/wenigzell/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-centrale/beckenried-klewenalp,1154,Beckenried - Klewenalp,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/beckenried-klewenalp/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-centrale/brunni-holzegg,2930,Brunni - Alpthal,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/brunni-holzegg/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+suisse-centrale/dallenwil-wirzweli,1164,Dallenwil - Wirzweli,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/dallenwil-wirzweli/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-centrale/engelberg,617,Engelberg,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/engelberg/bulletin-neige,BASE,2026-12-11,OPEN
+suisse-centrale/giswil-moerlialp,1159,Giswil - Mörlialp,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/giswil-moerlialp/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+suisse-centrale/hoch-ybrig,618,Hoch-Ybrig,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/hoch-ybrig/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-centrale/marbach,1157,Marbach - Marbachegg,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/marbach/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-centrale/melchsee-frutt,1158,Melchsee - Frutt,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/melchsee-frutt/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+suisse-centrale/mythenregion,1263,Mythenregion,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/mythenregion/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+suisse-centrale/neusell,1161,Rothenthurm,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/neusell/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-centrale/rigi,619,Rigi,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/rigi/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+suisse-centrale/sattel-hochstuckli,1153,Sattel - Hochstuckli,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/sattel-hochstuckli/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-centrale/schwyz-ibergeregg-mythen,1168,Schwyz - Ibergeregg (Mythen),Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/schwyz-ibergeregg-mythen/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+suisse-centrale/soerenberg,1265,Sörenberg,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/soerenberg/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+suisse-centrale/stoos,1162,Stoos,Suisse,CH,suisse-centrale,suisse-centrale,alpin,https://www.skiinfo.fr/suisse-centrale/stoos/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+suisse-orientale/amden,621,Amden,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/amden/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/atzmannig-goldingen,2162,Atzmännig Goldingen,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/atzmannig-goldingen/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/braunwald,622,Braunwald,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/braunwald/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/degersheim,1125,Degersheim,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/degersheim/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/ebenalp,1126,Ebenalp - Appenzellerland,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/ebenalp/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/ebnat-kappel,1127,Ebnat - Kappel,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/ebnat-kappel/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/elm,623,Elm,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/elm/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/flumserberg,624,Flumserberg - Heidiland,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/flumserberg/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/heiden-appenzellerland,1131,Heiden - Bischofsberg - Grub - Oberegg,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/heiden-appenzellerland/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/hemberg-bachli,1132,Hemberg - Bächli,Suisse,CH,suisse-orientale,oberland-bernois,alpin,https://www.skiinfo.fr/suisse-orientale/hemberg-bachli/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/jakobsbad-kronberg,1133,Jakobsbad - Kronberg,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/jakobsbad-kronberg/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/pizol-heidiland,1136,Pizol - Heidiland,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/pizol-heidiland/bulletin-neige,BASE,2026-12-11,OPEN
+suisse-orientale/ricken,2938,Ricken,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/ricken/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/schoenengrund,1137,Schönengrund - AppenzellerlandSchönengrund - Appenzellerland,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/schoenengrund/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/schwellbrunn,1139,Schwellbrunn - Appenzellerland,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/schwellbrunn/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/toggenburg,1140,Chäserrugg - Toggenburg,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/toggenburg/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+suisse-orientale/wildhaus-toggenburg,626,Wildhaus - Toggenburg,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/wildhaus-toggenburg/bulletin-neige,BASE,2026-12-11,CLOSED
+suisse-orientale/wolzenalp,1264,Krummenau - Wolzenalp/Toggenburg,Suisse,CH,suisse-orientale,suisse-orientale,alpin,https://www.skiinfo.fr/suisse-orientale/wolzenalp/bulletin-neige,BASE,2026-12-11,CLOSED
+tessin/airolo,1261,Airolo,Suisse,CH,tessin,tessin,alpin,https://www.skiinfo.fr/tessin/airolo/bulletin-neige,BASE,2026-12-11,CLOSED
+tessin/bosco-gurin,1283,Bosco Gurin,Suisse,CH,tessin,tessin,alpin,https://www.skiinfo.fr/tessin/bosco-gurin/bulletin-neige,BASE,2026-12-11,CLOSED
+tessin/cari,1282,Cari,Suisse,CH,tessin,tessin,alpin,https://www.skiinfo.fr/tessin/cari/bulletin-neige,BASE,2026-12-11,CLOSED
+tessin/nara,2464,Nara,Suisse,CH,tessin,tessin,alpin,https://www.skiinfo.fr/tessin/nara/bulletin-neige,BASE,2026-12-11,CLOSED
+trentin/alba-ciampac,3371,Alba - Ciampac - Buffaure,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/alba-ciampac/bulletin-neige,BASE,2026-12-11,OPEN
+trentin/alpe-cimbra,2263,Alpe Cimbra,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/alpe-cimbra/bulletin-neige,BASE,2026-12-11,OPEN
+trentin/andalo-fai-della-paganella,2684,Andalo - Fai della Paganella,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/andalo-fai-della-paganella/bulletin-neige,BASE,2026-12-11,NOT_REPORTED
+trentin/bolbeno,2007,Bolbeno,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/bolbeno/bulletin-neige,BASE,2026-12-11,CLOSED
+trentin/campitello-di-fassa-col-rodella-sellajoch,1992,Campitello di Fassa - Col Rodella - Sellajoch,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/campitello-di-fassa-col-rodella-sellajoch/bulletin-neige,BASE,2026-12-11,CLOSED
+trentin/canazei-belvedere,2499,Canazei - Belvedere,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/canazei-belvedere/bulletin-neige,BASE,2026-12-11,OPEN
+trentin/cavalese-alpe-cermis,3063,Cavalese - Alpe Cermis,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/cavalese-alpe-cermis/bulletin-neige,BASE,2026-12-11,OPEN
+trentin/falcade-passo-san-pellegrino,1976,San Pellegrino - Falcade,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/falcade-passo-san-pellegrino/bulletin-neige,BASE,2026-12-11,OPEN
+trentin/folgarida-marilleva,1852,Folgàrida - Marilléva,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/folgarida-marilleva/bulletin-neige,BASE,2026-12-11,OPEN
+trentin/lavarone-luserna,2589,Lavarone - Luserna,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/lavarone-luserna/bulletin-neige,BASE,2026-12-11,OPEN
+trentin/lavarone-rivetta,3400,Lavarone - Rivetta,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/lavarone-rivetta/bulletin-neige,BASE,2026-12-11,OPEN
+trentin/madonna-di-campiglio,224,Madonna di Campiglio,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/madonna-di-campiglio/bulletin-neige,BASE,2026-12-11,OPEN
+trentin/moena-alpe-lusia-bellamonte,1377,Moena-Alpe Lusia-Bellamonte,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/moena-alpe-lusia-bellamonte/bulletin-neige,BASE,2026-12-11,OPEN
+trentin/monte-bondone,2323,Monte Bondone,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/monte-bondone/bulletin-neige,BASE,2026-12-11,NOT_REPORTED
+trentin/panarotta-2002,2670,Panarotta 2002,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/panarotta-2002/bulletin-neige,BASE,2026-12-11,CLOSED
+trentin/passo-brocon-marande-funivie-lagorai,3091,Passo Brocon-Marande (Funivie Lagorai),Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/passo-brocon-marande-funivie-lagorai/bulletin-neige,BASE,2026-12-11,NOT_REPORTED
+trentin/passo-fedaia-marmolada,3092,Passo Fedaia - Marmolada,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/passo-fedaia-marmolada/bulletin-neige,BASE,2026-12-11,CLOSED
+trentin/passo-lavaze-oclini,2141,Passo Lavazè -  Oclini,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/passo-lavaze-oclini/bulletin-neige,BASE,2026-12-11,CLOSED
+trentin/passo-mendola-prati-di-golf,2075,Passo Mendola - Prati di Golf,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/passo-mendola-prati-di-golf/bulletin-neige,BASE,2026-12-11,CLOSED
+trentin/passo-rolle,2755,Passo Rolle,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/passo-rolle/bulletin-neige,BASE,2026-12-11,OPEN
+trentin/pejo,2247,Pejo,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/pejo/bulletin-neige,BASE,2026-12-11,CLOSED
+trentin/pinzolo,2248,Pinzolo,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/pinzolo/bulletin-neige,BASE,2026-12-11,NOT_REPORTED
+trentin/polsa-san-valentino,1789,Polsa - San Valentino,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/polsa-san-valentino/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+trentin/pontedilegno-tonale-adamello-ski,2271,Pontedilegno - Tonale,Italie,IT,trentin,lombardie,alpin,https://www.skiinfo.fr/trentin/pontedilegno-tonale-adamello-ski/bulletin-neige,BASE,2026-12-11,OPEN
+trentin/pozza-di-fassa-aloch-buffaure,3099,Pozza di Fassa - Aloch - Buffaure,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/pozza-di-fassa-aloch-buffaure/bulletin-neige,BASE,2026-12-11,CLOSED
+trentin/predaia,2241,Predaia,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/predaia/bulletin-neige,BASE,2026-12-11,CLOSED
+trentin/ruffre,2138,Ruffrè,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/ruffre/bulletin-neige,BASE,2026-12-11,CLOSED
+trentin/san-martino-di-castrozza-passo-rolle,1883,San Martino di Castrozza - Passo Rolle,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/san-martino-di-castrozza-passo-rolle/bulletin-neige,BASE,2026-12-11,OPEN
+trentin/tesero-centro-del-fondo,3113,Tesero,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/tesero-centro-del-fondo/bulletin-neige,BASE,2026-12-11,CLOSED
+trentin/vigo-di-fassa-pera-ciampedie,1689,Vigo di Fassa - Pera - Ciampedie,Italie,IT,trentin,trentin,alpin,https://www.skiinfo.fr/trentin/vigo-di-fassa-pera-ciampedie/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/achensee-christlum,2532,Achensee - Christlum,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/achensee-christlum/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/achensee-maurach,2391,Achensee - Maurach,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/achensee-maurach/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/achensee-pertisau,690,Achensee - Pertisau,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/achensee-pertisau/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/alpbachtal,703,Alpbach - Ski Juwel Alpbachtal Wildschönau,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/alpbachtal/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/auffach-ski-juwel,3790,Auffach - Ski Juwel,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/auffach-ski-juwel/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/axamer-lizum,544,Axamer - Lizum,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/axamer-lizum/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/biberwier-marienberg,1747,Biberwier - Marienberg,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/biberwier-marienberg/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/bichlbach,668,Bichlbach - Berwang,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/bichlbach/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/birkenlift-seefeld,3738,Birkenlift Seefeld,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/birkenlift-seefeld/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/brixen-im-thale,545,Brixen im Thale - SkiWelt,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/brixen-im-thale/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/buchensteinwand,1928,Buchensteinwand,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/buchensteinwand/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/ehrwalder-alm,2063,Ehrwalder Alm,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/ehrwalder-alm/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/ehrwalder-wettersteinbahnen,2107,Ehrwalder Wettersteinbahnen,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/ehrwalder-wettersteinbahnen/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/ellmau,546,Ellmau - SkiWelt,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/ellmau/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/fendels,1718,Fendels,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/fendels/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/fuegen-spieljoch,550,Fügen - Spieljoch,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/fuegen-spieljoch/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/galtuer-silvretta,674,Galtür - Silvretta,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/galtuer-silvretta/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/gerlos-zillertal-arena,688,Gerlos - Zillertal Arena,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/gerlos-zillertal-arena/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/glacier-de-kaunertal,558,Glacier de Kaunertal,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/glacier-de-kaunertal/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/glacier-de-pitztal,691,Glacier de Pitztal,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/glacier-de-pitztal/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/glacier-de-stubai,700,Glacier de Stubai,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/glacier-de-stubai/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/glungezer,2306,Glungezer,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/glungezer/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/gran,2398,Füssener Jöchle - Grän,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/gran/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/hintertux,675,Hintertux,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/hintertux/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/hochkoessen,682,Hochkössen,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/hochkoessen/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/hochkrimml-zillertal-arena,3728,Hochkrimml - Zillertal Arena,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/hochkrimml-zillertal-arena/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/hochoetz,1894,Hochoetz,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/hochoetz/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/hochzeiger,678,Hochzeiger,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/hochzeiger/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/hochzillertal,2011,Hochzillertal,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/hochzillertal/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/hochzillertal-hochfuegen,676,Hochfügen,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/hochzillertal-hochfuegen/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/hopfgarten-im-brixental,1792,Hopfgarten im Brixental - SkiWelt,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/hopfgarten-im-brixental/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/imst,2002,Imst,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/imst/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/innsbrucker-nordkettenbahnen,189,Innsbruck - Nordkette,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/innsbrucker-nordkettenbahnen/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/ischgl,677,Ischgl,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/ischgl/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/itter,2275,Itter - SkiWelt,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/itter/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/joechelspitze-lechtal,2776,Jöchelspitze - Lechtal,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/joechelspitze-lechtal/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/jungholz,2500,Jungholz,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/jungholz/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+tyrol/kals-matrei,1713,Kals - Großglockner Resorts Kals/Matrei,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/kals-matrei/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/kappl,679,Kappl,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/kappl/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/kelchsau,2085,Kelchsau - SkiWelt,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/kelchsau/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+tyrol/kirchdorf-st-johann,2587,Kirchdorf in Tirol,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/kirchdorf-st-johann/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/kitzbuehel,203,Kitzbühel,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/kitzbuehel/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/kuehtai,1313,Kühtai,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/kuehtai/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/lermoos-grubigstein,2136,Lermoos - Grubigstein,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/lermoos-grubigstein/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/mayrhofen,685,Mountopolis Mayrhofen,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/mayrhofen/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/mieders,1804,Serlesbahnen - Mieders,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/mieders/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/muttereralm,1889,Muttereralm,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/muttereralm/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/nauders,686,Nauders,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/nauders/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/nesselwangle,1776,Nesselwängle,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/nesselwangle/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/neuleutasch,2927,Neuleutasch,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/neuleutasch/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+tyrol/neustift,1317,Elferlifte Neustift,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/neustift/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/niederau,3745,Niederau - Ski Juwel Alpbachtal Wildschönau,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/niederau/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/oberau,1899,Oberau - Ski Juwel Alpbachtal Wildschönau,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/oberau/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/obergurgl-hochgurgl,564,Obergurgl - Hochgurgl,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/obergurgl-hochgurgl/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/obertilliach-golzentipp,2058,Obertilliach - Golzentipp,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/obertilliach-golzentipp/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/patscherkofel,689,Innsbruck Igls - Patscherkofel,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/patscherkofel/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/planberg-und-wiesenlifte,3775,Achensee - Planberg- und Wiesenlifte,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/planberg-und-wiesenlifte/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/rangger-koepfl,1882,Rangger Köpfl,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/rangger-koepfl/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/reith-im-alpbachtal,2433,Reith i. A. - Ski Juwel Alpbachtal Wildschönau,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/reith-im-alpbachtal/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/reutte-hahnenkamm,2740,Reutte Hahnenkamm,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/reutte-hahnenkamm/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/rifflsee-pitztal,2913,Rifflsee - Pitztal,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/rifflsee-pitztal/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/schattwald-zoeblen,1869,Schattwald - Zöblen,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/schattwald-zoeblen/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/scheffau,693,Scheffau - SkiWelt,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/scheffau/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/schwaz-pill,2579,Kellerjochbahn - Schwaz - Pill,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/schwaz-pill/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/see-im-paznauntal,2208,See im Paznauntal,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/see-im-paznauntal/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/seefeld-gschwandtkopf,1318,Seefeld - Gschwandtkopf,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/seefeld-gschwandtkopf/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/seefeld-leutasch,1863,Katzenkopf Leutasch,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/seefeld-leutasch/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/seefeld-rosshuette,2914,Seefeld - Rosshütte,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/seefeld-rosshuette/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/serfaus-fiss-ladis,695,Serfaus Fiss Ladis,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/serfaus-fiss-ladis/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/sillian,2749,Sillian,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/sillian/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/ski-juwel-alpbachtal-wildschoenau,543,Ski Juwel Alpbachtal Wildschönau,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/ski-juwel-alpbachtal-wildschoenau/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/skiwelt-wilder-kaiser-brixental,696,SkiWelt Wilder Kaiser - Brixental,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/skiwelt-wilder-kaiser-brixental/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/soelden,571,Sölden,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/soelden/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/soell,3447,Söll - SkiWelt,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/soell/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/st-anton,422,St. Anton,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/st-anton/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/st-jakob-im-defereggental,2911,St. Jakob im Defereggental,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/st-jakob-im-defereggental/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/st-johann-in-tirol,536,St. Johann in Tirol,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/st-johann-in-tirol/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/steinberg-am-rofan,692,Steinberg am Rofan,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/steinberg-am-rofan/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/steinplatte-waidring,701,Steinplatte Waidring,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/steinplatte-waidring/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/stubaital-schlick-2000,2046,Stubaital - Schlick 2000,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/stubaital-schlick-2000/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/tannheim-neunerkoepfle,2527,Tannheim - Neunerköpfle,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/tannheim-neunerkoepfle/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/tiroler-zugspitzarena,3446,Tiroler Zugspitz Arena,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/tiroler-zugspitzarena/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/tux-finkenberg,548,Ski-&Glacier World Zillertal 3000 – Tux-Finkenberg,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/tux-finkenberg/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/venet,2698,Venet,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/venet/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/vent,1901,Vent,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/vent/bulletin-neige,BASE,2026-12-11,CLOSED
+tyrol/wald-koenigsleiten-zillertal-arena,2065,Wald - Königsleiten - Zillertal Arena,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/wald-koenigsleiten-zillertal-arena/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/westendorf,702,Westendorf - SkiWelt,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/westendorf/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/zahmer-kaiser-walchsee,2160,Zahmer Kaiser - Walchsee,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/zahmer-kaiser-walchsee/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+tyrol/zell-am-ziller-zillertal-arena,579,Zell am Ziller - Zillertal Arena,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/zell-am-ziller-zillertal-arena/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/zettersfeld,683,Lienzer Bergbahnen - Zettersfeld - Hochstein,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/zettersfeld/bulletin-neige,BASE,2026-12-11,OPEN
+tyrol/zillertal-arena,2278,Zillertal Arena,Autriche,AT,tyrol,tyrol,alpin,https://www.skiinfo.fr/tyrol/zillertal-arena/bulletin-neige,BASE,2026-12-11,OPEN
+valais/aletsch-arena,1236,Aletsch Arena,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/aletsch-arena/bulletin-neige,BASE,2026-12-11,OPEN
+valais/anzere,651,Anzère,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/anzere/bulletin-neige,BASE,2026-12-11,OPEN
+valais/arolla,1230,Arolla,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/arolla/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+valais/belalp,1260,Belalp - Blatten - Naters,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/belalp/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/bellwald,1251,Bellwald,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/bellwald/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/bruson,1232,Bruson et Val de Bagnes,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/bruson/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/buerchen-toerbel,1233,Bürchen - Törbel,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/buerchen-toerbel/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/champery,652,Champéry,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/champery/bulletin-neige,BASE,2026-12-11,OPEN
+valais/champex-lac,2931,Champex - Lac,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/champex-lac/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/crans-montana,654,Crans Montana,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/crans-montana/bulletin-neige,BASE,2026-12-11,OPEN
+valais/eischoll,1259,Eischoll,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/eischoll/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/evolene,655,Evolène,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/evolene/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/graechen,656,Grächen,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/graechen/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/grimentz-zinal,657,Grimentz-Zinal,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/grimentz-zinal/bulletin-neige,BASE,2026-12-11,OPEN
+valais/la-fouly,1237,La Fouly - Val Ferret,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/la-fouly/bulletin-neige,BASE,2026-12-11,OPEN
+valais/la-tzoumaz,1248,La Tzoumaz,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/la-tzoumaz/bulletin-neige,BASE,2026-12-11,OPEN
+valais/les-crosets,1235,Les Crosets,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/les-crosets/bulletin-neige,BASE,2026-12-11,OPEN
+valais/les-marecottes-salvan,1239,Les Marécottes - Salvan,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/les-marecottes-salvan/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/leukerbad,658,Leukerbad,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/leukerbad/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+valais/loetschental,1238,Lötschental,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/loetschental/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+valais/morgins,659,Morgins,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/morgins/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/nax,1241,Nax/Mont-Noble,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/nax/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/nendaz,660,Nendaz,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/nendaz/bulletin-neige,BASE,2026-12-11,OPEN
+valais/obergoms,2094,Obergoms,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/obergoms/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/ovronnaz,1243,Ovronnaz,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/ovronnaz/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/rosswald-brig,1240,Rosswald - Brig,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/rosswald-brig/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/saas-almagell,2664,Saas Almagell,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/saas-almagell/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/saas-balen,2042,Saas Balen,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/saas-balen/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/saas-fee,661,Saas Fee,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/saas-fee/bulletin-neige,BASE,2026-12-11,CLOSED_TEMP
+valais/saas-grund,1748,Saas-Grund,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/saas-grund/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/st-luc-chandolin,1255,St-Luc Chandolin,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/st-luc-chandolin/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/thyon-4-vallees,663,Thyon 4 Vallées,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/thyon-4-vallees/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/torgon,1253,Torgon,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/torgon/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/unterbach,1249,Unterbäch,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/unterbach/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/verbier,484,Verbier,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/verbier/bulletin-neige,BASE,2026-12-11,OPEN
+valais/vercorin,1250,Vercorin,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/vercorin/bulletin-neige,BASE,2026-12-11,OPEN
+valais/veysonnaz,1254,Veysonnaz,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/veysonnaz/bulletin-neige,BASE,2026-12-11,OPEN
+valais/vicheres-liddes,2607,Vichères - Liddes,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/vicheres-liddes/bulletin-neige,BASE,2026-12-11,CLOSED
+valais/zermatt,517,Zermatt,Suisse,CH,valais,valais,alpin,https://www.skiinfo.fr/valais/zermatt/bulletin-neige,BASE,2026-12-11,OPEN
+vallee-daoste/antagnod,2277,Antagnod,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/antagnod/bulletin-neige,BASE,2026-12-11,OPEN
+vallee-daoste/brusson,1943,Brusson,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/brusson/bulletin-neige,BASE,2026-12-11,CLOSED
+vallee-daoste/cervinia-breuil,1374,Cervinia - Breuil,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/cervinia-breuil/bulletin-neige,BASE,2026-12-11,OPEN
+vallee-daoste/chamois,1951,Chamois,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/chamois/bulletin-neige,BASE,2026-12-11,CLOSED
+vallee-daoste/champoluc-monterosa-ski,2717,Champoluc - Monterosa Ski,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/champoluc-monterosa-ski/bulletin-neige,BASE,2026-12-11,OPEN
+vallee-daoste/champorcher,2010,Champorcher,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/champorcher/bulletin-neige,BASE,2026-12-11,OPEN
+vallee-daoste/cogne,1734,Cogne,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/cogne/bulletin-neige,BASE,2026-12-11,CLOSED
+vallee-daoste/colle-di-joux,2182,Colle di Joux,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/colle-di-joux/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+vallee-daoste/courmayeur,605,Courmayeur,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/courmayeur/bulletin-neige,BASE,2026-12-11,OPEN
+vallee-daoste/gressoney-la-trinite,2452,Gressoney-La-Trinité - Monterosa Ski,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/gressoney-la-trinite/bulletin-neige,BASE,2026-12-11,OPEN
+vallee-daoste/gressoney-saint-jean,2634,Gressoney-Saint-Jean,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/gressoney-saint-jean/bulletin-neige,BASE,2026-12-11,CLOSED
+vallee-daoste/la-magdeleine,1809,La Magdeleine,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/la-magdeleine/bulletin-neige,BASE,2026-12-11,CLOSED
+vallee-daoste/la-thuile,1917,La Thuile,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/la-thuile/bulletin-neige,BASE,2026-12-11,OPEN
+vallee-daoste/ollomont,2389,Ollomont,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/ollomont/bulletin-neige,BASE,2026-12-11,CLOSED
+vallee-daoste/pila,2443,Pila,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/pila/bulletin-neige,BASE,2026-12-11,OPEN
+vallee-daoste/saint-rhemy-crevacol,3426,Saint Rhemy - Crevacol,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/saint-rhemy-crevacol/bulletin-neige,BASE,2026-12-11,OPEN
+vallee-daoste/torgnon,3115,Torgnon,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/torgnon/bulletin-neige,BASE,2026-12-11,CLOSED
+vallee-daoste/val-di-rhemes-notre-dame,2476,Rhemes - Notre Dame,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/val-di-rhemes-notre-dame/bulletin-neige,BASE,2026-12-11,CLOSED
+vallee-daoste/valgrisenche,3119,Valgrisenche,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/valgrisenche/bulletin-neige,BASE,2026-12-11,CLOSED
+vallee-daoste/valtournenche,3121,Valtournenche,Italie,IT,vallee-daoste,vallee-daoste,alpin,https://www.skiinfo.fr/vallee-daoste/valtournenche/bulletin-neige,BASE,2026-12-11,OPEN
+venetie/arabba-marmolada,2385,Arabba Marmolada,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/arabba-marmolada/bulletin-neige,BASE,2026-12-11,OPEN
+venetie/asiago,2551,Asiago,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/asiago/bulletin-neige,BASE,2026-12-11,OPEN
+venetie/auronzo,2547,Auronzo di Cadore,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/auronzo/bulletin-neige,BASE,2026-12-11,CLOSED
+venetie/comprensorio-ski-civetta,3077,Comprensorio Ski Civetta,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/comprensorio-ski-civetta/bulletin-neige,BASE,2026-12-11,OPEN
+venetie/cortina-dampezzo,604,Cortina d'Ampezzo,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/cortina-dampezzo/bulletin-neige,BASE,2026-12-11,OPEN
+venetie/lessinia,3085,Lessinia,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/lessinia/bulletin-neige,BASE,2026-12-11,CLOSED
+venetie/misurina,2423,Misurina,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/misurina/bulletin-neige,BASE,2026-12-11,CLOSED
+venetie/monte-avena,2538,Monte Avena,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/monte-avena/bulletin-neige,BASE,2026-12-11,CLOSED
+venetie/monte-baldo,3087,Monte Baldo,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/monte-baldo/bulletin-neige,BASE,2026-12-11,CLOSED
+venetie/nevegal,2413,Nevegal,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/nevegal/bulletin-neige,BASE,2026-12-11,CLOSED
+venetie/padola-val-comelico,3078,Padola Val Comelico,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/padola-val-comelico/bulletin-neige,BASE,2026-12-11,CLOSED
+venetie/recoaro-mille,2688,Recoaro Mille,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/recoaro-mille/bulletin-neige,BASE,2026-12-11,CLOSED
+venetie/san-vito-di-cadore,2682,San Vito di Cadore,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/san-vito-di-cadore/bulletin-neige,BASE,2026-12-11,CLOSED
+venetie/tambre-pian-cansiglio,3110,Tambre - Pian Cansiglio,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/tambre-pian-cansiglio/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+venetie/tonezza-altfiorentini,3114,Tonezza - Alt.Fiorentini,Italie,IT,venetie,venetie,alpin,https://www.skiinfo.fr/venetie/tonezza-altfiorentini/bulletin-neige,BASE,2026-12-11,CLOSED
+vorarlberg/alberschwende-brueggelekopf,1733,Alberschwende - Brüggelekopf,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/alberschwende-brueggelekopf/bulletin-neige,BASE,2026-12-11,CLOSED_PERMANENT
+vorarlberg/alpenarena-hochhaderich,2519,Alpenarena Hochhäderich,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/alpenarena-hochhaderich/bulletin-neige,BASE,2026-12-11,CLOSED
+vorarlberg/andelsbuch-niedere,2302,Andelsbuch Niedere,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/andelsbuch-niedere/bulletin-neige,BASE,2026-12-11,CLOSED
+vorarlberg/brandnertal,581,Brandnertal,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/brandnertal/bulletin-neige,BASE,2026-12-11,OPEN_WEEKEND
+vorarlberg/damuels,2765,Damüls,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/damuels/bulletin-neige,BASE,2026-12-11,OPEN
+vorarlberg/diedamskopf,1881,Diedamskopf,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/diedamskopf/bulletin-neige,BASE,2026-12-11,CLOSED
+vorarlberg/egg-schetteregg,2545,Egg Schetteregg,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/egg-schetteregg/bulletin-neige,BASE,2026-12-11,CLOSED
+vorarlberg/faschina-fontanella,1772,Faschina - Fontanella,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/faschina-fontanella/bulletin-neige,BASE,2026-12-11,CLOSED
+vorarlberg/gargellen,1319,Gargellen,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/gargellen/bulletin-neige,BASE,2026-12-11,OPEN
+vorarlberg/golm,2393,Golm,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/golm/bulletin-neige,BASE,2026-12-11,OPEN
+vorarlberg/gurtis,1793,Gurtis,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/gurtis/bulletin-neige,BASE,2026-12-11,CLOSED
+vorarlberg/hochlitten-riefensberg,2361,Hochlitten Riefensberg,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/hochlitten-riefensberg/bulletin-neige,BASE,2026-12-11,CLOSED
+vorarlberg/kristberg-silbertal,1952,Kristberg Silbertal,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/kristberg-silbertal/bulletin-neige,BASE,2026-12-11,CLOSED
+vorarlberg/laterns,2644,Laterns - Gapfohl,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/laterns/bulletin-neige,BASE,2026-12-11,CLOSED
+vorarlberg/lech-zuers-am-arlberg,212,Lech Zürs am Arlberg,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/lech-zuers-am-arlberg/bulletin-neige,BASE,2026-12-11,OPEN
+vorarlberg/schwarzenberg-boedele,1759,Bödele - Schwarzenberg,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/schwarzenberg-boedele/bulletin-neige,BASE,2026-12-11,CLOSED
+vorarlberg/silvretta-bielerhoehe,2523,Silvretta-Bielerhöhe,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/silvretta-bielerhoehe/bulletin-neige,BASE,2026-12-11,CLOSED
+vorarlberg/silvretta-montafon,2612,Silvretta Montafon,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/silvretta-montafon/bulletin-neige,BASE,2026-12-11,OPEN
+vorarlberg/sonnenkopf,736,Sonnenkopf,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/sonnenkopf/bulletin-neige,BASE,2026-12-11,CLOSED
+vorarlberg/stuben,2064,Stuben am Arlberg,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/stuben/bulletin-neige,BASE,2026-12-11,OPEN
+vorarlberg/walmendingerhorn-ifen-heuberg,2217,Walmendingerhorn - Ifen - Heuberg,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/walmendingerhorn-ifen-heuberg/bulletin-neige,BASE,2026-12-11,OPEN
+vorarlberg/warth-schroecken,1717,Warth - Schröcken,Autriche,AT,vorarlberg,vorarlberg,alpin,https://www.skiinfo.fr/vorarlberg/warth-schroecken/bulletin-neige,BASE,2026-12-11,OPEN
