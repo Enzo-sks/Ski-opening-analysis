@@ -6,7 +6,7 @@ import pandas as pd
 r=requests.get('https://www.skiinfo.fr/alpes-du-nord/dates-ouverture-stations')
 print(r.status_code)
 html=r.text
-with open("output.html", "w", encoding="utf-8") as f:
+with open("qlq_stations_date-d'ouverture.html", "w", encoding="utf-8") as f:
     f.write(html)
 
 soup=bs(html, 'html.parser')
