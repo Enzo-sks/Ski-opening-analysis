@@ -13,7 +13,7 @@ Règles appliquées par le code (ne pas les modifier) : robots.txt vérifié à 
 ## 1. Ordre de lancement
 
 ```powershell
-cd "C:\Users\...\Projet d'analyse de data"
+cd "C:\Users\...\Projet d'analyse de data\V_inf project"
 py build_cohort.py               # 1. cohorte figée (~40 requêtes, ~4 min) -> cohort_frozen.csv
 py build_cohort.py --altitudes   # 2. OPTIONNEL, une seule fois : altitudes (~765 requêtes, ~1 h 05)
 py collect.py --run-id TEST_1    # 3. un passage d'essai, à lire attentivement
