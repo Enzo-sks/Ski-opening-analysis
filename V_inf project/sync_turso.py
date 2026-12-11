@@ -77,7 +77,11 @@ class Masqueur:
     """Retire URL et token de tout texte avant de le journaliser."""
 
     def __init__(self, *secrets):
+        from urllib.parse import urlsplit
         self.secrets = [s for s in secrets if s]
+        for s in list(self.secrets):  # masque aussi le nom d'hôte seul (ex. panel-xxx.turso.io)
+            if "://" in s and urlsplit(s).netloc:
+                self.secrets.append(urlsplit(s).netloc)
 
     def __call__(self, texte):
         texte = str(texte)
