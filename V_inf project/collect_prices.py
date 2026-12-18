@@ -354,4 +354,11 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    code = main()
+    if code in (0, 2):  # relevé complet ou mis en pause : on envoie ce qui est prêt vers Turso
+        try:
+            import sync_turso
+            sync_turso.synchroniser(C.configurer_logs("collect_prices"))
+        except Exception as e:
+            C.configurer_logs("collect_prices").error(f"Turso : erreur inattendue ({type(e).__name__})")
+    sys.exit(code)
