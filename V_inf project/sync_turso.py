@@ -45,7 +45,9 @@ TABLES = {
     "page_fetches": ["run_id", "page_url"],
     "snapshots": ["station_id", "run_id"],
     "requests_log": ["id"],
+    "prices": ["station_id", "run_id", "ticket_type", "category", "duration"],  # relevés de prix (collect_prices.py)
 }
+TAILLE_LOT = 1500  # instructions par requête HTTP pour les gros envois (relevé de prix ≈ 18 000 lignes)
 VUES = ["v_historique", "v_changements", "v_resume_passages"]
 
 
@@ -174,6 +176,38 @@ class Turso:
             raise TursoErreur("transaction annulée (ROLLBACK) : "
                               + (premiere.get("message", "?") if premiere else "COMMIT non exécuté"))
 
+    def _post_flux(self, base, baton, reqs):
+        r = self.s.post(f"{base}/v2/pipeline", json={"baton": baton, "requests": reqs}, timeout=TIMEOUT)
+        if r.status_code != 200:
+            raise TursoErreur(f"HTTP {r.status_code} : {r.text[:300]}")
+        j = r.json()
+        for res in j.get("results", []):
+            if res.get("type") == "error":
+                raise TursoErreur(res.get("error", {}).get("message", "erreur inconnue"))
+        return j.get("baton"), (j.get("base_url") or base).rstrip("/")
+
+    def transaction_par_lots(self, stmts, taille=TAILLE_LOT):
+        """
+        Transaction ATOMIQUE trop grosse pour une seule requête : un flux Hrana (baton) garde la même
+        connexion ; BEGIN dans la 1re requête, les instructions par lots, COMMIT dans la dernière.
+        Toute erreur -> ROLLBACK explicite ; si la connexion tombe avant le COMMIT, le serveur abandonne
+        la transaction à l'expiration du flux : rien n'est jamais validé à moitié.
+        """
+        base, baton = self.base, None
+        ex = lambda s: {"type": "execute", "stmt": s}
+        try:
+            baton, base = self._post_flux(base, None, [ex(_stmt("BEGIN"))])
+            for i in range(0, len(stmts), taille):
+                baton, base = self._post_flux(base, baton, [ex(s) for s in stmts[i:i + taille]])
+            self._post_flux(base, baton, [ex(_stmt("COMMIT")), {"type": "close"}])
+        except Exception:
+            if baton:
+                try:
+                    self._post_flux(base, baton, [ex(_stmt("ROLLBACK")), {"type": "close"}])
+                except Exception:
+                    pass
+            raise
+
 
 # ---------------------------------------------------------------------------
 # Préparation des données
@@ -220,6 +254,19 @@ def a_envoyer(con):
     n_log = con.execute("SELECT COUNT(*) FROM requests_log WHERE id>?", (max_log,)).fetchone()[0]
     stations_changees = meta_get(con, "turso:stations") != empreinte_stations(con)
     return runs, max_log, n_log, stations_changees
+
+
+def releves_prix(con):
+    """Relevés de prix pas encore (ou plus) à jour sur Turso : [(run_id, signature)]."""
+    if not con.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='prices'").fetchone():
+        return []
+    out = []
+    for rid, n, fin, n_ok in con.execute(
+            "SELECT run_id, COUNT(*), MAX(scraped_at_utc), SUM(fetch_status='OK') FROM prices GROUP BY run_id ORDER BY run_id"):
+        sig = f"{n}|{fin}|{n_ok}"
+        if meta_get(con, f"turso:prix:{rid}") != sig:
+            out.append((rid, sig))
+    return out
 
 
 def verifier_schema(con, turso):
@@ -270,7 +317,8 @@ def synchroniser(log=None, verifier_seulement=False):
             log.info(f"Turso : vues absentes côté Turso (non créées automatiquement) : {vues_absentes}")
 
         log.info(f"Turso : à envoyer : {len(runs)} passage(s), {n_log} ligne(s) de journal, "
-                 f"stations {'modifiées' if stations_changees else 'inchangées'}")
+                 f"stations {'modifiées' if stations_changees else 'inchangées'}, "
+                 f"{len(releves_prix(con))} relevé(s) de prix")
         if verifier_seulement:
             for r in runs:
                 n = con.execute("SELECT COUNT(*) FROM snapshots WHERE run_id=?", (r["run_id"],)).fetchone()[0]
@@ -297,6 +345,13 @@ def synchroniser(log=None, verifier_seulement=False):
             turso.transaction(stmts)
             meta_set(con, f"turso:run:{rid}", signature_run(r))
             log.info(f"Turso : passage {rid} envoyé ({len(stmts)} lignes)")
+
+        # Unité 3 : un relevé de prix complet à la fois (atomique, envoyé par lots dans une seule transaction)
+        for rid, sig in releves_prix(con):
+            stmts = upserts(con, "prices", "WHERE run_id=?", (rid,))
+            turso.transaction_par_lots(stmts)
+            meta_set(con, f"turso:prix:{rid}", sig)
+            log.info(f"Turso : relevé de prix {rid} envoyé ({len(stmts)} lignes)")
 
         utc, _ = C.maintenant()
         meta_set(con, "turso:last_ok", C.iso(utc))
@@ -353,7 +408,7 @@ def etat_local():
     con = C.ouvrir_db()
     try:
         runs, _, n_log, _ = a_envoyer(con)
-        return len(runs), meta_get(con, "turso:last_error") or "", meta_get(con, "turso:last_ok")
+        return len(runs) + len(releves_prix(con)), meta_get(con, "turso:last_error") or "", meta_get(con, "turso:last_ok")
     finally:
         con.close()
 
