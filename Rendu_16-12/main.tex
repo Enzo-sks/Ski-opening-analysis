@@ -1,0 +1,364 @@
+\documentclass[11pt,a4paper]{article}
+
+% ================= Packages =================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{charter}                 % body font
+\usepackage[scaled=0.92]{helvet}     % headings font
+\usepackage[margin=2cm, top=2.6cm, bottom=2.8cm]{geometry}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{amsmath,amssymb}
+\usepackage{pifont}                  % snowflake symbols
+\usepackage[dvipsnames]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{calc,shadings,positioning,arrows.meta}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[most]{tcolorbox}
+\usepackage[font=small, labelfont={bf,color=accent}]{caption}
+\usepackage{xurl}
+\usepackage[colorlinks=true, linkcolor=accent, urlcolor=glacier, citecolor=glacier]{hyperref}
+
+% ================= Winter palette =================
+\definecolor{accent}{HTML}{0B3C5D}   % night navy
+\definecolor{glacier}{HTML}{2E86C1}  % glacier blue
+\definecolor{light}{HTML}{E8F4FA}    % ice
+\definecolor{frost}{HTML}{BFDDEC}    % frost
+\definecolor{grey}{HTML}{5F6B76}
+% one shade per stage of the research design, from light to night
+\definecolor{stage1}{HTML}{5FA8D3}   % purpose
+\definecolor{stage2}{HTML}{2E86C1}   % paradigm
+\definecolor{stage3}{HTML}{1B5E8C}   % design
+\definecolor{stage4}{HTML}{0B3C5D}   % frame
+
+% ================= Symbols =================
+\newcommand{\snowflake}{{\color{glacier}\ding{100}}}
+
+% ================= Headings: each section carries its stage tab =================
+\newcommand{\stagecolor}{accent}
+\newcommand{\stagename}{}
+\newcommand{\setstage}[2]{\renewcommand{\stagecolor}{#1}\renewcommand{\stagename}{#2}}
+\newcommand{\stagetab}{\tikz[baseline=(t.base)]\node[fill=\stagecolor, text=white,
+  font=\sffamily\scriptsize\bfseries, inner xsep=6pt, inner ysep=3pt, rounded corners=2pt](t){\stagename};}
+\newcommand{\secrule}{\tikz\shade[left color=\stagecolor, right color=white] (0,0) rectangle (\linewidth,0.9pt);}
+\titleformat{\section}
+  {\sffamily\Large\bfseries\color{accent}}
+  {\stagetab\hspace{0.6em}\thesection}{0.6em}{}
+  [\vspace{-0.3em}\secrule]
+\titlespacing*{\section}{0pt}{1.6em}{0.8em}
+
+\titleformat{\subsection}
+  {\sffamily\normalsize\bfseries\color{glacier}}
+  {\thesubsection}{0.6em}{}
+\titlespacing*{\subsection}{0pt}{0.9em}{0.2em}
+
+% ================= Lists and spacing =================
+\setlist{itemsep=2pt, topsep=3pt, leftmargin=1.5em}
+\setlist[itemize]{label={\small\snowflake}}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+
+% ================= Footer (mountain line) =================
+\newcommand{\mountainfooter}{%
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[frost!60] ($(current page.south west)+(0,0)$) -- ++(0,1.1)
+    -- ++(2.0,0.5) -- ++(1.6,-0.4) -- ++(2.2,0.7) -- ++(1.8,-0.5) -- ++(2.4,0.6)
+    -- ++(1.7,-0.5) -- ++(2.0,0.4) -- ++(2.0,-0.3) -- (current page.south east) -- cycle;
+  \fill[light] ($(current page.south west)+(0,0)$) -- ++(0,0.7)
+    -- ++(2.6,0.4) -- ++(2.0,-0.3) -- ++(2.4,0.5) -- ++(2.6,-0.4) -- ++(2.2,0.3)
+    -- ++(2.5,-0.2) -- (current page.south east) -- cycle;
+\end{tikzpicture}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\mountainfooter\sffamily\footnotesize\color{accent}\textbf{\thepage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\headrule}{}
+\fancypagestyle{titlepage}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+  \fancyfoot[C]{\mountainfooter\sffamily\footnotesize\color{accent}\textbf{\thepage}}}
+
+% ================= Boxes =================
+\newtcolorbox{keybox}[1]{enhanced, colback=light, colframe=accent, boxrule=0.6pt,
+  arc=3pt, left=8pt, right=8pt, top=6pt, bottom=6pt,
+  fonttitle=\sffamily\bfseries, coltitle=white, colbacktitle=accent,
+  title={\ding{100}\ #1},
+  overlay={\node[anchor=south east, text=frost, font=\Huge] at ([xshift=-6pt,yshift=4pt]frame.south east) {\ding{102}};}}
+
+\newtcolorbox{questionbox}{enhanced, colback=white, colframe=glacier, boxrule=1.2pt,
+  arc=3pt, left=12pt, right=12pt, top=8pt, bottom=8pt, fontupper=\color{accent},
+  borderline west={4pt}{0pt}{accent}}
+
+% ethics runs across the design and the analysis, as a band
+\newtcolorbox{ethicsbox}{enhanced, colback=white, colframe=frost, boxrule=0.8pt, arc=3pt,
+  left=10pt, right=10pt, top=6pt, bottom=6pt, fontupper=\small,
+  title={\sffamily\bfseries\small $\longleftarrow$\quad ETHICS\quad $\longrightarrow$},
+  coltitle=accent, colbacktitle=frost, halign title=center}
+
+% ================= Document =================
+\begin{document}
+\thispagestyle{titlepage}
+
+% ---------- Title banner: night sky, snowy peaks, falling snow ----------
+\begin{tikzpicture}[remember picture, overlay, shift={(current page.north west)}]
+  \shade[top color=accent, bottom color=glacier] (0,0) rectangle (21.1,-6.6);
+  \foreach \i in {1,...,80}{
+    \pgfmathsetmacro{\px}{rnd*21}\pgfmathsetmacro{\py}{-0.2-rnd*4.2}\pgfmathsetmacro{\r}{0.015+rnd*0.045}
+    \fill[white, opacity=0.8] (\px,\py) circle (\r);}
+  \fill[frost!70!glacier] (0,-6.6) -- (0,-5.4) -- (2.3,-4.5) -- (4.0,-5.1) -- (6.6,-4.1) -- (8.8,-5.0)
+    -- (11.2,-4.3) -- (13.3,-5.0) -- (15.3,-4.2) -- (17.3,-4.9) -- (21.1,-4.6) -- (21.1,-6.6) -- cycle;
+  \foreach \x/\y in {2.3/-4.5, 6.6/-4.1, 11.2/-4.3, 15.3/-4.2}{
+    \fill[white] (\x,\y) -- (\x-0.42,\y-0.30) -- (\x-0.22,\y-0.24) -- (\x,\y-0.36) -- (\x+0.22,\y-0.24) -- (\x+0.42,\y-0.30) -- cycle;}
+  \fill[white] (0,-6.6) -- (0,-6.0) -- (3.2,-5.2) -- (5.6,-5.8) -- (8.6,-4.9) -- (11.2,-5.7)
+    -- (14.2,-5.0) -- (17.0,-5.8) -- (21.1,-5.4) -- (21.1,-6.6) -- cycle;
+  \node[anchor=north, text=white, font=\sffamily\huge\bfseries, align=center] at (10.55,-1.2)
+    {Do Ski Resorts Open\\[2pt] for the Snow or for the Skiers?};
+  \node[anchor=north, text=frost, font=\sffamily\large] at (10.55,-3.2)
+    {\ding{100}\quad Data collection and research plan \quad\ding{100}};
+\end{tikzpicture}
+
+\vspace*{4.2cm}
+\begin{center}
+  {\sffamily\normalsize\color{accent}\textbf{Enzo Sakhinis} \quad\snowflake\quad \textbf{Imane Sihami} \quad\snowflake\quad \textbf{Mohamed Aziz Zammel}}\\[2pt]
+  {\sffamily\small\color{grey}16 December 2026}
+\end{center}
+
+% ---------- Research design map ----------
+\begin{center}
+\begin{tikzpicture}[
+    font=\sffamily\footnotesize,
+    head/.style={minimum width=4.05cm, minimum height=0.72cm, text=white, font=\sffamily\bfseries\normalsize},
+    q/.style={text=grey, font=\sffamily\scriptsize\bfseries, align=center, text width=3.8cm},
+    card/.style={fill=light, rounded corners=3pt, align=center, text width=3.7cm, inner sep=5pt, text=accent},
+    arr/.style={-{Stealth[length=2.2mm]}, glacier, thick}]
+  % column headers
+  \foreach \i/\c/\t in {0/stage1/PURPOSE, 1/stage2/PARADIGM, 2/stage3/DESIGN, 3/stage4/FRAME}{
+    \node[head, fill=\c, anchor=north west] (h\i) at (\i*4.3,0) {\t};
+    \fill[light!45] (\i*4.3,-0.72) rectangle ++(4.05,-6.0);}
+  % PURPOSE
+  \node[q, below=0.15cm of h0] (q0) {WHY ASK?};
+  \node[card, below=0.08cm of q0] (p1) {\textbf{Initial question}\\ snow, holidays, or business?};
+  \node[card, below=0.25cm of p1] (p2) {\textbf{Context}\\ demand peaks come when snow is still thin};
+  \node[card, below=0.25cm of p2, fill=stage1, text=white] (p3) {\textbf{Contribution}\\ first daily measure of what resorts really open};
+  % PARADIGM
+  \node[q, below=0.15cm of h1] (q1) {WHAT IS THERE TO STUDY?};
+  \node[card, below=0.08cm of q1] (o1) {\textbf{The opening decision}\\ when to open, and how much};
+  \node[q, below=0.2cm of o1] (q1b) {HOW CAN WE KNOW IT?};
+  \node[card, below=0.08cm of q1b] (o2) {Business motives are unseen: what is left once snow is held fixed};
+  \node[card, below=0.25cm of o2, fill=stage2, text=white] (o3) {\textbf{RQ1} share open \quad \textbf{RQ2} opening date};
+  % DESIGN
+  \node[q, below=0.15cm of h2] (q2) {WHAT DATA? HOW?};
+  \node[card, below=0.08cm of q2] (d1) {\textbf{Skiinfo.fr} reports for 765 resorts, scraped twice a day};
+  \node[card, below=0.25cm of d1] (d2) {\textbf{School holidays}\\ 7 resort + visitor countries};
+  \node[card, below=0.25cm of d2] (d3) {\textbf{11 Dec -- end of Feb}\\ $\approx$ 61\,000 resort-days};
+  % FRAME
+  \node[q, below=0.15cm of h3] (q3) {DATA INTO EVIDENCE};
+  \node[card, below=0.08cm of q3] (f1) {\textbf{RQ1} fixed-effects panel, panel logit};
+  \node[card, below=0.25cm of f1] (f2) {\textbf{RQ2} survival model, reliability of announced dates};
+  \node[card, below=0.25cm of f2] (f3) {\textbf{Claims} and threats to validity};
+  % flow between stages: chevrons on the header bars
+  \foreach \i in {0,1,2}{
+    \pgfmathtruncatemacro{\j}{\i+1}
+    \fill[stage\j] (\i*4.3+4.05,0) -- ++(0.22,-0.36) -- ++(-0.22,-0.36) -- cycle;}
+  % ethics band
+  \draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, stage3, thick] (8.6,-6.95) -- (16.95,-6.95)
+    node[midway, fill=white, text=stage3, font=\sffamily\scriptsize\bfseries, inner sep=3pt] {ETHICS};
+\end{tikzpicture}
+\end{center}
+
+% =====================================================================
+\setstage{stage1}{PURPOSE}
+\section{Why this question}
+
+Every morning in winter, each ski resort decides how much of its area to run. The snow sets a ceiling: a slope with 10\,cm of snow on rocks stays closed. Below that ceiling, the choice is economic. Each lift that turns costs staff, electricity and grooming, and a resort that expects few skiers may keep part of its area closed. Yet a day pass usually costs the same whether 20 or 80 lifts are running.
+
+School holidays sharpen this trade-off. Christmas brings the first wave of skiers when the snow cover is often still thin, and February brings the largest one. The Cour des comptes \cite{courdescomptes} describes French resorts as financially fragile, dependent on a few weeks of the year, and often run or funded by municipalities.
+
+\subsection{What the first days of collection already show}
+On 11 December, the first day of our collection, 458 closed resorts announced an opening date (Figure~\ref{fig:dates}). If each resort waited for enough snow, these dates would be spread out. Instead, \textbf{84\% of them fall on a Saturday} and they pile up on 12, 19 and 26 December. The 19th is the first day of the French Christmas holidays, chosen by 59 closed French resorts; in Germany and Italy, where holidays start later, the most frequent date is the 26th. Announcing a date is not opening on it, though: on 15 December, 76 resorts were still closed although their date had passed.
+
+\begin{figure}[h!]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=\linewidth, height=4.8cm, ybar, bar width=5pt, bar shift=0pt,
+  xmin=0.5, xmax=40.5, ymin=0, ymax=130,
+  axis lines*=left, axis line style={grey!60},
+  xtick={5,12,19,26,33,40},
+  xticklabels={Sat 5 Dec, Sat 12 Dec, Sat 19 Dec, Sat 26 Dec, Sat 2 Jan, Sat 9 Jan},
+  tick label style={font=\sffamily\scriptsize, text=grey}, yticklabel style={/pgf/number format/assume math mode=true},
+  ylabel={\sffamily\scriptsize resorts}, ylabel style={text=grey},
+  ymajorgrids, grid style={frost!70},
+  nodes near coords, nodes near coords style={font=\sffamily\tiny, text=accent},
+  point meta=explicit symbolic, enlarge x limits=false]
+  \fill[light] (axis cs:18.5,0) rectangle (axis cs:34.5,130);
+  \node[font=\sffamily\scriptsize, text=glacier, anchor=north] at (axis cs:26.5,128) {French Christmas holidays};
+  \addplot[fill=frost, draw=none] coordinates {
+    (1,1)[] (2,1)[] (4,2)[] (8,1)[] (10,2)[] (11,8)[] (13,2)[] (15,1)[] (18,18)[18] (20,5)[]
+    (23,1)[] (24,1)[] (25,17)[17] (32,1)[] (34,4)[] (37,1)[]};
+  \addplot[fill=accent, draw=none] coordinates {
+    (5,33)[33] (12,102)[102] (19,117)[117] (26,93)[93] (33,13)[13] (40,7)[7]};
+\end{axis}
+\end{tikzpicture}
+\caption{Opening date \emph{announced} by the 458 resorts closed on 11 December 2026, read from a single run (dark bars: Saturdays). 27 dates outside this window are not shown. Source: our Skiinfo collection.}
+\label{fig:dates}
+\end{figure}
+
+\subsection{What this project adds}
+Studies on skiing and weather measure \emph{demand}: tickets sold, skier visits. Nobody measures \emph{supply}, i.e.\ how much of each resort is actually open, day after day. Our project brings three things that do not exist today:
+\begin{itemize}
+  \item \textbf{A measure of how much opening follows the snow and how much it follows the calendar}, at the daily level, for 765 resorts in 7 countries.
+  \item \textbf{A measure of how reliable announced opening dates are}: for each resort, the gap between the date it announced and the day it actually opened.
+  \item \textbf{An open dataset} of daily opening and snow conditions over a whole season, which others can reuse.
+\end{itemize}
+The answer matters beyond the ski industry. If resorts open according to the calendar rather than the snow, snowmaking, energy and public money are spent to hold dates, not to follow the weather: climate adaptation plans should take this into account. For skiers, it means paying the same price for much less outside the holidays.
+
+% =====================================================================
+\setstage{stage2}{PARADIGM}
+\section{What we study, and what we can know}
+
+\subsection{The object and how we can observe it}
+A resort decides \emph{when} it opens for the season and \emph{how much} it opens each day (share of lifts and slopes running). Both are published daily in its snow report. Business decisions themselves cannot be seen: we have no data on costs or ticket sales. We reason indirectly: if the same resort, with the same snow and weather, opens more on holiday days, the gap cannot come from physical conditions and we attribute it to expected demand. Three problems make this harder than it looks:
+\begin{itemize}
+  \item \textbf{Holidays and snow arrive together.} Among open resorts, the share of lifts running rose from 49\% to 60\% between 11 and 15 December, before any holiday. A plain holiday / non-holiday comparison would mix this season trend with the holiday effect.
+  \item \textbf{Snow is partly a choice.} Resorts make artificial snow before the holidays, and the reported depth includes it. We will also use natural snowfall (fresh snow over 24 and 72 hours), which no resort can choose.
+  \item \textbf{Reports are written by the resorts}, which may want to look attractive during the holidays, and some are not updated daily. We record the age of each report.
+\end{itemize}
+
+\begin{questionbox}
+\textbf{RQ1.} At equal snow and weather, is a larger share of lifts and slopes open during school holidays, and on weekends, than on other days?\\[4pt]
+\textbf{RQ2.} Do resorts open on the date they announced, and is their actual opening date driven by the snow or by the start of the holidays?
+\end{questionbox}
+
+\subsection{Related work}
+Shih, Nicholls and Holecek \cite{shih2009} use daily lift-ticket sales at two Michigan resorts and show that temperature, snow depth and wind chill drive demand; our daily design is close to theirs, but they do not study opening. Gonseth \cite{gonseth2013} finds, for 74 Swiss ski areas, that snow conditions and snowmaking drive skier visits. Steiger et al.\ \cite{steiger2019} review 119 studies on climate change and ski tourism and identify the start of the season as the most exposed period. None of them observes the daily opening decision.
+
+% =====================================================================
+\setstage{stage3}{DESIGN}
+\section{How we collect the data}
+
+\subsection{Sources}
+\textbf{Skiinfo.fr} (OnTheSnow network) publishes a daily report for each resort, written by the resort itself: status, open and total lifts and slopes, snow depth at the bottom and top, fresh snow, weather, and announced opening and closing dates (Figure~\ref{fig:screenshot}). Using a single aggregator gives the same format for seven countries, which removes most of the harmonisation work the subject warns about. \textbf{School holidays} come from the OpenHolidays API for the resort countries and the main visitor countries (Netherlands, Belgium, Poland\ldots), completed with official calendars for France, Italy and Slovenia, where the API was incomplete.
+
+\begin{figure}[h!]
+\centering
+\IfFileExists{skiinfo_screenshot.png}{%
+  \fcolorbox{frost}{white}{\includegraphics[width=0.55\textwidth]{skiinfo_screenshot.png}}%
+}{%
+  \fcolorbox{accent}{light}{\parbox{0.55\textwidth}{\centering\vspace{2cm}
+  \sffamily\small\color{grey} [skiinfo\_screenshot.png missing]\vspace{2cm}}}%
+}
+\caption{A Skiinfo.fr snow report (Val Thorens, 14 December 2026).}
+\label{fig:screenshot}
+\end{figure}
+
+\subsection{Unit, sample and duration}
+One observation is \textbf{one resort on one day} (we collect two reports a day and keep the evening one). The list of resorts was frozen on the first day to keep the panel balanced: 765 resorts in 32 Skiinfo regions (Austria 224, Italy 164, France 157, Switzerland 151, Germany 57, Slovenia 11, Liechtenstein 1). Resorts in pre-Alpine regions are flagged as a comparison group.
+
+We will keep the collection running \textbf{at least until the end of February}, and ideally until the end of the season. February matters for identification: the French winter holidays are staggered by zone (zone C from 6 February, zone A from 13 February, zone B from 20 February), so the share of French children on holiday changes week after week while the snow is comparable. Until the end of February, this gives about \textbf{61\,000 resort-days}, built from about 122\,000 raw reports. The analysis for the course will use the data available at each deadline.
+
+\subsection{Variables}
+\begin{table}[h!]
+\centering
+\small
+\rowcolors{2}{white}{light}
+\begin{tabularx}{\textwidth}{>{\leavevmode\color{accent}\bfseries}l l X}
+\toprule
+\rowcolor{accent}\textcolor{white}{\textbf{Group}} & \textcolor{white}{\textbf{Variables}} & \textcolor{white}{\textbf{Description}} \\
+\midrule
+Opening & \texttt{lifts\_open/total}, \texttt{runs\_open/total} & Open and total lifts and slopes \\
+ & \texttt{etat\_norm}, \texttt{opening\_date} & Status (open, weekends only, closed\ldots); announced opening date \\
+Snow & \texttt{snow\_base\_cm}, \texttt{snow\_summit\_cm} & Snow depth, bottom / top \\
+ & \texttt{snow\_24h\_cm}, \texttt{snow\_72h\_cm}, \texttt{forecast\_snow\_3d\_cm} & Fresh snow; forecast snowfall \\
+Weather & \texttt{temp\_base\_max}, \texttt{temp\_summit\_max}, \texttt{wind} & Temperature, wind \\
+Resort & \texttt{pays\_code}, \texttt{region\_slug}, \texttt{altitude\_*} & Country, region, altitude \\
+Holidays & \textit{holiday\_home}, \textit{holiday\_FR}, \textit{holiday\_NL}\ldots & Share of each country on school holiday (0--1) \\
+Quality & \texttt{report\_age\_days}, \texttt{fetch\_status} & Age of the report; success of the collection \\
+\bottomrule
+\end{tabularx}
+\caption{Main variables (about 45 columns in the raw table). Variables in \textit{italics} are built after collection.}
+\label{tab:vars}
+\end{table}
+
+\subsection{Running the collection over a whole season}
+A collection of this length only works if it runs without us. We wrote a Python scraper (\texttt{requests}, \texttt{BeautifulSoup}) that reads the 31 regional pages holding the reports of all 765 resorts, as JSON embedded in the HTML. A scheduled task runs it every day at 08:00 and 17:00, and a third task checks the data every evening.
+
+\begin{center}
+\small
+\rowcolors{2}{white}{light}
+\begin{tabular}{>{\leavevmode\color{accent}\bfseries}l r r}
+\toprule
+\rowcolor{accent}\textcolor{white}{\textbf{}} & \textcolor{white}{\textbf{First 5 days}} & \textcolor{white}{\textbf{Planned (to end of Feb)}} \\
+\midrule
+Runs & 9 & $\approx$ 160 \\
+Pages requested & 279 & $\approx$ 5\,000 \\
+Raw resort reports & 6\,885 & $\approx$ 122\,000 \\
+Resorts read per run & 765 / 765 & \\
+Duration of a run & $\approx$ 3 min & \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+To last for months, the pipeline has to cope with failures on its own. A run that fails can be restarted and completes only the missing pages, without duplicates; a lock prevents two runs at once; every request is logged (time, URL, HTTP code, duration); the database is backed up every evening and copied after each run to an online database (Turso) shared by the group. Raw HTML is kept for parsing failures and for one weekly sample, so that the data can be re-read if the site changes. This was tested for real twice: on the evenings of 11 and 13 December, the computer woke up without a network connection. The scraper could not read \texttt{robots.txt}, so it stopped as designed and marked the run as partial; the run was resumed the same evening and no day was lost.
+
+Looking at the data also showed what the cleaning will need to handle: 17 open resorts do not report their number of open lifts (stored as missing, never as zero), a few announced dates are read in the wrong year (e.g.\ 2030-12-25), and some reports are several days old.
+
+\begin{ethicsbox}
+We read \texttt{robots.txt} before each run and only request allowed pages. Requests are sent one at a time, 4 to 6 seconds apart, with the default \texttt{requests} User-Agent and a contact address in the \texttt{From} header. The scraper stops on any block (HTTP 403 or 429, captcha) and never tries to get around it. We collect only public information about resorts: no login, no forms, no personal data.
+\end{ethicsbox}
+
+\subsection{Limits of the sample}
+Skiinfo does not list every small lift in the Alps, so the sample leans towards medium and large resorts. The 255 resorts already open on 11 December never show their opening day, so they cannot enter RQ2 (left censoring).
+
+% =====================================================================
+\setstage{stage4}{FRAME}
+\section{How we will turn the data into evidence}
+
+\subsection{Preparing and describing the panel}
+We keep one report per resort and day, check that open lifts lie between zero and the total, and flag reports that are several days old. Each resort is matched to the school holidays of its country, and of its German state, Swiss canton or Italian region when possible, and to the holidays of the main visitor countries. The first graph will show the daily share of open lifts by country with each country's holidays shaded: if resorts react to demand, the curves should rise at different dates in different countries; if they react only to snow, they should move together after each snowfall.
+
+\subsection{Models}
+\begin{keybox}{Main model (RQ1)}
+\vspace{-6pt}
+\begin{multline*}
+\text{OpenShare}_{it} = \beta\,\text{Holiday}_{c(i),t} + \gamma\,\text{Weekend}_t + \delta' \text{Snow}_{it} + \theta' \text{Weather}_{it} \\
++ f(\text{DaysSinceOpening}_{it}) + \alpha_i + \varepsilon_{it}
+\end{multline*}
+\small $i$: resort, $t$: day, $c(i)$: country or region, $\alpha_i$: resort fixed effect.
+$\boldsymbol{\beta}$ measures how much more of the resort is open on holiday days, for the same resort and the same snow.
+\end{keybox}
+
+The holiday effect can be separated from the season trend because holidays do not start on the same day everywhere. At Christmas: France on 19 December, Austria on 24 December, Italy on 23 or 24 December depending on the region, German states on various dates. In February, the three French zones follow each other week after week, and Dutch, Belgian and Polish holidays add further variation. Weekends give a smaller demand peak every week. As variants, we will estimate a panel logit for whether the resort is open at all, and split the sample by altitude and size.
+
+For \textbf{RQ2}, we follow the resorts closed on 11 December until they open, with a survival model (Cox model with time-varying snow and a holiday indicator; resorts still closed at the end are right-censored). If opening follows the calendar, the chance of opening should jump on the first day of the holidays, whatever the snow. Comparing the actual and announced dates gives a reliability measure for each resort. A machine learning model predicting the open share from snow and weather alone is a possible extension: its errors on holiday days give another measure of the holiday effect.
+
+\textbf{Possible extension.} Skiinfo also has a lift-pass page for each resort, and \texttt{robots.txt} allows it. If prices are published there, we will collect them once and compute a \emph{price per open lift} for each day, a simple measure of what skiers get for their money inside and outside the holidays.
+
+\subsection{What the results would mean}
+If $\beta > 0$, resorts open more during holidays at equal snow: part of the opening decision is commercial, skiers outside the holidays pay the same for less, and pricing linked to the share open would be justified. If $\beta \approx 0$, opening follows the snow, and the debate on resorts should focus on snow and climate risk. Differences between small and large, low and high resorts would show which ones depend most on the holidays, which can help target public support.
+
+% =====================================================================
+\begin{thebibliography}{9}
+\small
+
+\bibitem{shih2009}
+Shih, C., Nicholls, S., \& Holecek, D. F. (2009). Impact of weather on downhill ski lift ticket sales. \emph{Journal of Travel Research}, 47(3), 359--372. \url{https://doi.org/10.1177/0047287508321207}
+
+\bibitem{gonseth2013}
+Gonseth, C. (2013). Impact of snow variability on the Swiss winter tourism sector: implications in an era of climate change. \emph{Climatic Change}, 119, 307--320.
+
+\bibitem{steiger2019}
+Steiger, R., Scott, D., Abegg, B., Pons, M., \& Aall, C. (2019). A critical review of climate change risk for ski tourism. \emph{Current Issues in Tourism}, 22(11), 1343--1379. \url{https://doi.org/10.1080/13683500.2017.1410110}
+
+\bibitem{courdescomptes}
+Cour des comptes (2024). \emph{Les stations de montagne face au changement climatique}. Rapport public thématique, February 2024. \url{https://www.ccomptes.fr}
+
+\end{thebibliography}
+
+\end{document}
