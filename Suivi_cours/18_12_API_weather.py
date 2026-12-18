@@ -15,8 +15,13 @@ data = resp.json()
 
 openweathermap_url = 'https://api.openweathermap.org/data/2.5'
 
-get_weather_url = openweathermap_url + '/weather?lat=' + str(data['latitude']) + '&lon=' + str(data['longitude']) + '&appid=ffb7B9808e07c9135bdcc7d1e867253d'
-resp = requests.get(get_weather_url)
+params = {
+    'lat': data['latitude'],
+    'lon': data['longitude'],
+    'appid': 'ffb7B9808e07c9135bdcc7d1e867253d'
+}
+get_weather_url = openweathermap_url + '/weather'
+resp = requests.get(get_weather_url, params=params)
 data = resp.json()
 #print(get_weather_url)
 print("Weather in", data['name'], ":", data['weather'][0]['description'], "Temperature:", ( data['main']['temp'] - 273.15 ), "°C") # temp in Kelvin, convert to Celsius
